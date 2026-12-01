@@ -51,10 +51,19 @@ Select **Claim All** next to the My Validators heading (it shows your total pend
 When you want your coins back, select **Unstake** on the validator's card. In the **Unstake from …** window, enter an amount (the **25%**, **50%**, **75%** and **Max** shortcuts are based on what you have **Staked** with that validator), then select **Unstake** and confirm. This does not return your BZE straight away. It starts the **unbonding period**, a waiting time during which the coins are locked and earn nothing, before they arrive back in your wallet.
 
 {% hint style="warning" %}
-**Unstaking is not instant.** The unbonding period is set by the network and can change through governance. The **Unstake** window tells you its current length before you confirm, and once you have a stake the **Your Stake** card on the dashboard shows it too. During that time your coins are locked and earn no rewards, and the Staking app cannot cancel an unbonding once it has started. If you only want to switch validators, **moving your stake** avoids this wait entirely.
+**Unstaking is not instant.** The unbonding period is set by the network and can change through governance. The **Unstake** window tells you its current length before you confirm, and once you have a stake the **Your Stake** card on the dashboard shows it too. During that time your coins are locked and earn no rewards. Changed your mind? You can [cancel the unbonding](#cancelling-an-unbonding) before it completes. If you only want to switch validators, **moving your stake** avoids this wait entirely.
 {% endhint %}
 
 Everything you are unstaking appears under **Unbonding Delegations**, soonest first. Each entry shows the amount, the time left (for example **5d left**) and the date it **Completes**. Once the wait is over, it is marked **Ready** and the coins are back in your wallet.
+
+### Cancelling an unbonding
+
+Changed your mind while you wait? Select **Cancel unbonding** on an entry under **Unbonding Delegations**, or **Cancel all** to cancel several at once. The **Cancel unbonding** window lists the entries and their total. Confirm, and the coins go back to staking with the **same validator** and start earning rewards again. Select **Keep unbonding** to close the window without changing anything.
+
+* **The whole entry is cancelled.** The app puts back the full amount of each entry you pick, not a part of it.
+* **Not while the validator is jailed.** The network refuses to cancel an unbonding from a jailed validator until it is unjailed, so the app disables that entry's button and explains why. **Cancel all** leaves such entries out.
+* **Not once it has completed.** An entry marked **Ready**, or about to finish, can no longer be cancelled: the coins are already back, or about to be back, in your wallet.
+* **Unstaking again starts over.** If you unstake those coins later, a new, full unbonding period begins.
 
 ## Moving your stake
 
