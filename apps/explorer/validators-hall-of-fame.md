@@ -51,7 +51,7 @@ A few tips:
 
 * **Spread it out.** Splitting your stake between two or three members lowers your risk further.
 * **Check the commission.** The Hall of Fame says nothing about price. Compare commissions on the validator pages; the **Your reward rate here** tile shows what you would earn after commission.
-* **Look again now and then.** Membership is live. If a validator you back drops out, its page tells you why, and you can move your stake without waiting by redelegating (see [Managing Your Stake](../staking/managing-your-stake.md)).
+* **Look again now and then.** Membership is live. If a validator you back drops out, its page tells you why, and you can usually move your stake without waiting by redelegating (see [Managing Your Stake](../staking/managing-your-stake.md); a recent move into that validator has to [settle first](../staking/managing-your-stake.md#redelegation-to-this-validator-already-in-progress)).
 
 {% hint style="info" %}
 The Hall of Fame tab only appears while at least one validator meets the rule. Being outside it doesn't mean a validator is bad, only that it hasn't proven all four things recently: a validator that joined lately, for example, wasn't around to vote on the last four proposals.
