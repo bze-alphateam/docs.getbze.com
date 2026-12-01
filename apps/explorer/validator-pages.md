@@ -41,7 +41,7 @@ Hover the dot (or tap it) for the detail, for example "Signed the latest block" 
 Uptime is the share of the network's recent signing window that the validator signed. It turns red below 99.5%: a validator that keeps slipping can be **jailed**, which stops its rewards and costs the people staked with it a small part of their stake.
 
 {% hint style="warning" %}
-**A red dot is your early warning.** Most apps only tell you once a validator is already jailed. The explorer shows you while it is still happening, so you can move your stake before any penalty. Redelegating is instant and keeps your rewards running (see [Managing Your Stake](../staking/managing-your-stake.md)).
+**A red dot is your early warning.** Most apps only tell you once a validator is already jailed. The explorer shows you while it is still happening, so you can move your stake before any penalty. Redelegating is instant and keeps your rewards running (see [Managing Your Stake](../staking/managing-your-stake.md)), unless a recent move into that validator is still settling (see [Redelegation to this validator already in progress](../staking/managing-your-stake.md#redelegation-to-this-validator-already-in-progress)).
 {% endhint %}
 
 ### Stake changes
