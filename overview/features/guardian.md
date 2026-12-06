@@ -16,7 +16,7 @@ layout:
 
 Most decisions on BeeZee are made by **governance**: someone puts forward a proposal, BZE stakers vote, and the change happens only if the vote passes. That is slow on purpose, because a vote takes days. In an emergency, though, such as a bug being exploited or a bridged token whose home chain has been hacked, days are too long.
 
-The **guardian** covers that gap. It is one address that can pull a few emergency brakes straight away, without waiting for a vote. It can only **stop** things. Switching anything back on is always left to a governance vote.
+The **guardian** covers that gap. It is one address that can pull a few emergency brakes straight away, without waiting for a vote. It can only **stop** things. Switching them back on is left to a governance vote (or, after a full chain halt, to the validators).
 
 {% hint style="info" %}
 On the [BZE Explorer](https://explorer.getbze.com/emergency) the guardian is called the **Emergency key**. Both names mean the same address.
