@@ -83,5 +83,5 @@ A liquidity pool's **swap fee**, and how it's split between liquidity providers,
 * **The network's own coin** is set to BZE: the coin that fees are converted into. It doesn't change.
 
 {% hint style="info" %}
-**Halted tokens aren't a parameter.** Governance can pause trading in a specific token through a proposal of its own. Paused tokens are listed under [Halted denoms](https://explorer.getbze.com/parameters#halted) on the same explorer page.
+**Halted tokens aren't a parameter.** Governance can pause trading in a specific token through a proposal of its own, and in an emergency so can the network's [guardian](../features/guardian.md). Only governance lifts a pause. Paused tokens are listed under [Halted denoms](https://explorer.getbze.com/parameters#halted) on the same explorer page.
 {% endhint %}

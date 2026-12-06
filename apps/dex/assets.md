@@ -55,7 +55,7 @@ A **Verified** badge is a helpful signal, not a guarantee of value. An unverifie
 
 ## Trading halted
 
-Very occasionally, BeeZee ends support for a token, and the network stops executing orders and swaps with it. This is decided by a governance vote of BZE stakers, never by a single person. Such a token gets a red **Trading halted** badge on the **Exchange**, **Pools** and **Assets** pages, and its page explains that it's no longer tradeable on BeeZee. From then on:
+Very occasionally, BeeZee ends support for a token, and the network stops executing orders and swaps with it. This is decided by a governance vote of BZE stakers or, in an emergency, by the network's [guardian](../../overview/features/guardian.md); only a governance vote can lift it. Such a token gets a red **Trading halted** badge on the **Exchange**, **Pools** and **Assets** pages, and its page explains that it's no longer tradeable on BeeZee. From then on:
 
 * **Order forms are locked** on its markets, and orders already in the book won't fill.
 * **Swaps skip it**: it disappears from the swap pickers, and routes never go through its pools.
