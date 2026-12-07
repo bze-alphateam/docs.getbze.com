@@ -41,7 +41,7 @@ The **Module accounts** list names the accounts that belong to the network itsel
 
 ## Halted denoms
 
-Governance can pause a token on the network, for example when its home network has a problem. The **Halted denoms** section lists every paused token. While a token is halted there is no trading, no swaps, no new pools and it can't be used to pay fees. Cancelling your orders, removing liquidity and transfers still work, so you can always get your coins out. Another proposal lifts the halt. If the list is empty, the page simply says **No denom is halted**.
+Governance can pause a token on the network, for example when its home network has a problem, and in an emergency so can the network's [guardian](../../overview/features/guardian.md). The **Halted denoms** section lists every paused token. While a token is halted there is no trading, no swaps, no new pools and it can't be used to pay fees. Cancelling your orders, removing liquidity and transfers still work, so you can always get your coins out. Only another proposal lifts the halt, never the guardian. If the list is empty, the page simply says **No denom is halted**.
 
 {% content-ref url="../../using-the-apps/fees-and-settings.md" %}
 [fees-and-settings.md](../../using-the-apps/fees-and-settings.md)

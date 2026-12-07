@@ -43,7 +43,7 @@ Don't wait for January: the sooner you act, the easier it is. You have two ways 
 If your USDC.n sits in a **liquidity pool** or an **open order**, first [remove the liquidity](../../apps/dex/liquidity-pools.md) or cancel the order to bring it back to your wallet.
 
 {% hint style="warning" %}
-**USDC.n may be halted.** BeeZee can stop all trading of USDC.n through a governance vote (see [Halted tokens](#halted-tokens) below). If that happens, swapping it on BeeZee is no longer an option, but withdrawing it, sending it and taking it out of orders and pools still work.
+**USDC.n may be halted.** BeeZee can stop all trading of USDC.n (see [Halted tokens](#halted-tokens) below). If that happens, swapping it on BeeZee is no longer an option, but withdrawing it, sending it and taking it out of orders and pools still work.
 {% endhint %}
 
 {% hint style="success" %}
@@ -52,7 +52,7 @@ If your USDC.n sits in a **liquidity pool** or an **open order**, first [remove 
 
 ## Halted tokens
 
-When a token can no longer be trusted to keep its value, as with USDC.n, BeeZee can **halt** it. Halting is decided by **governance**: someone puts forward a proposal, and BZE stakers vote on it. Only a vote can halt a token, and only a vote can lift the halt. BZE itself can never be halted.
+When a token can no longer be trusted to keep its value, as with USDC.n, BeeZee can **halt** it. Halting is normally decided by **governance**: someone puts forward a proposal, and BZE stakers vote on it. In an emergency the network's [guardian](guardian.md) can halt a token straight away, but only a vote can lift the halt. BZE itself can never be halted.
 
 Once a token is halted, the network no longer exchanges it for anything, in any app:
 
@@ -69,7 +69,7 @@ You keep full control of what you own. You can still:
 In the DEX a halted token carries a red **Trading halted** badge, and its markets and pools show a notice explaining what is still possible. See [Trading halted](../../apps/dex/assets.md#trading-halted) for what you'll see there.
 
 {% hint style="info" %}
-**Nothing is halted by surprise.** A halt only takes effect once its governance proposal has passed, after a public vote. You can follow proposals and their results on the [block explorer](https://explorer.getbze.com/).
+**Planned halts go through a public vote.** Retiring a token, as with USDC.n, is decided by a governance proposal you can follow on the [block explorer](https://explorer.getbze.com/). Only an emergency halt by the [guardian](guardian.md) takes effect without a vote, and lifting any halt always takes one.
 {% endhint %}
 
 ## Closed deposits
