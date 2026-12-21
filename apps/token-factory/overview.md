@@ -38,7 +38,7 @@ The home page asks **What are you building today?** and offers six starting poin
 | **Create a DEX market** | Let people swap a pair instantly, or trade it with limit orders. |
 | **Create staking rewards** | Reward people who hold a token or LP shares: any token, not only yours. |
 | **Grow a community** | Airdrop tokens to wallets, stakers or liquidity providers, or run a raffle. |
-| **Create a DAO** | Coming soon. |
+| **Create a DAO** | Let a group or a token's stakers decide together: proposals, votes and a treasury. |
 | **Create a trading contest** | Coming soon. |
 
 A starting point with options first opens a short **Choose** screen that compares them side by side, then takes you into the steps:
@@ -47,8 +47,10 @@ A starting point with options first opens a short **Choose** screen that compare
 * **Create staking rewards** → **Compounded reward** (marked **Recommended**) or **Simple reward**. See [Growing Your Community](growing-your-community.md).
 * **Grow a community** → **Airdrop tokens** or **Burning raffle**. See [Growing Your Community](growing-your-community.md).
 
+**Create a DAO** has no Choose screen: its steps start by asking **Who votes in your DAO?**, **Stakers** or **A member list**. For a DAO voted by your token's stakers, see [A DAO for Your Token](dao-for-your-token.md); DAOs are then run in the [BeeZee DAO](../dao/README.md) app.
+
 {% hint style="info" %}
-**DAO and trading contests aren't available yet.** Their tiles are shown dashed and marked **Coming soon**; they open nothing until they ship.
+**Trading contests aren't available yet.** Their tile is shown dashed and marked **Coming soon**; it opens nothing until they ship.
 {% endhint %}
 
 ## Work on something that exists
@@ -70,6 +72,7 @@ Every flow in Token Factory follows the same four beats: **Pick**, **Fill in**, 
 * **One step at a time.** The current step is one open card, headed "Step 2 of 4" and its name. Steps you finished shrink to a one-line summary with an **Edit** button, and the steps still to come are greyed out. Scrolling only scrolls: it never moves you to another step.
 * **No wallet needed to fill in.** You can explore every flow before connecting.
 * **You will pay.** Next to the steps (below them on a phone), a panel lists each cost, the network fee and the **Total**, and whether your balance covers it. Each cost has a small info tip explaining it.
+* **Paying in your own token.** If you pay fees in another token (see [Fees & Settings](../../using-the-apps/fees-and-settings.md)), the panel shows each app fee converted to that token, for example **≈ 101 PAGE**. When that token has a [transfer fee](managing-your-token.md#fees-and-community-pool), it is already included in the amount. If you don't hold enough, the panel says so, for example **Not enough PAGE · paid in BZE**, and the fee is taken in BZE instead.
 * **The Review is always last.** It shows what **you pay** and what **you get**, and reminds you when an action can't be undone, before you sign.
 * **Then a Done screen.** It confirms what you made and proposes a **Recommended next** step, carrying what you just created, sometimes with one or two others. If you came from a token's page, a **Back to** button takes you there.
 

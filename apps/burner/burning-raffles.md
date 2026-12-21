@@ -25,7 +25,7 @@ From there:
 1. **You contribute.** Each contribution costs a fixed price in the raffle's coin, and it goes into the pot.
 2. **Each contribution is drawn on its own.** The network draws your first contribution 2 blocks after you join, then the next one in the following block, and so on, one per block. Five contributions means five separate draws.
 3. **Winners take a share of the pot.** A winning contribution receives a percentage of the pot as it stands at that moment, paid straight to your wallet. A contribution that doesn't win stays in the pot, so the prize grows as people take part.
-4. **The rest is burned.** When the raffle ends, everything still in the pot is destroyed.
+4. **The rest is burned.** When the raffle ends, everything still in the pot is destroyed. A coin that can't be burned on BeeZee, such as a bridged coin, is locked forever instead.
 
 Your chance is shown as "**1 in N**", and it applies to **each contribution**: with a 1 in 10 chance, every contribution you make has its own 1 in 10 chance to win. More contributions give you more chances, but never a guaranteed win.
 

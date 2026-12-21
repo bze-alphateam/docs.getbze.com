@@ -31,7 +31,7 @@ A **liquidity pool** is a shared pot of two tokens that anyone can swap between 
 4. **Review**: you pay the creation fee and both starting amounts; you get a liquidity pool anyone can swap in.
 
 {% hint style="warning" %}
-**The first deposit stays in the pool forever.** It sets the starting price and becomes the pool's permanent floor: nobody can take it out, you included, and you get no withdrawable share for it. The swap fee and where it goes are also fixed when the pool is created. To add liquidity you can take back later, use the DEX once the pool exists.
+**The first deposit stays in the pool forever.** It sets the starting price and becomes the pool's permanent floor: nobody can take it out, you included, and you get no withdrawable share for it. Choose the swap fee and where it goes with care: you can't change them yourself later. Only a governance vote can change an existing pool's swap fee and split. To add liquidity you can take back later, use the DEX once the pool exists.
 {% endhint %}
 
 Select **Create pool** and confirm in your wallet. Swaps can start right away. The Done screen recommends **Add liquidity on DEX**, where you can add liquidity you can take out any time, and has a **Copy pool link** button so you can share the pool.

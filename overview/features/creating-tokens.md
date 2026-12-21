@@ -25,7 +25,8 @@ As a token creator you can:
 * **Run campaigns** — simple rewards with an end date, for example to reward the people who add liquidity to your pool.
 * **Get your logo in every wallet** — Token Factory walks you through listing your token in the Cosmos Chain Registry.
 * **Give it its own look** — a brand kit (a font plus colours for light and dark mode) that apps like Communities use to draw your token's page.
-* **Fix the supply for good** _(optional, permanent)_ — renounce admin so nobody can ever mint more, and everyone sees a fixed supply.
+* **Fix the supply for good** _(optional, permanent)_ — turn off minting so nobody can ever mint more while you stay the admin and can still update your token, or renounce admin altogether. Either way, everyone sees a fixed supply.
+* **Earn from your token's fees** — add a small extra to the app fees and network fees people pay in your token, and send it to your project's community pool, for example its multisig.
 * **Reward traders _(coming soon)_** — reward the people who trade your token in a chosen market.
 * **Pay fees in your own token** — set up a liquidity pool between your token and BZE, and your token can be used to pay the network's fees.
 

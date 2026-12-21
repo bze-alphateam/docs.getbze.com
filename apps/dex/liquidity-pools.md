@@ -41,7 +41,7 @@ Open any pool to see its **Pool Details**:
 * **APR**: an estimate of the yearly return for liquidity providers: the providers' share of the last day's fees, compared with the pool's size and scaled up to a year. A quiet day lowers it, a busy one raises it.
 * **Locked Forever**: liquidity that has been sent to the Burner and can never be withdrawn by anyone. It's a strong sign of commitment, because that part of the pool can't be pulled out from under traders. The **Burner** link opens the pool's LP token in the Burner app, where you can see it.
 * **Locked in Boost Rewards**: liquidity that providers have locked into simple rewards (see [Boost Rewards](#boost-rewards) below).
-* **Trading Fee**: the pool's fee on every swap, and how it's split between **LP Rewards** (you, the liquidity providers), **Protocol** (development and maintenance) and **Buyback & Burn**, which uses its share to buy back BZE and burn it.
+* **Trading Fee**: the pool's fee on every swap, and how it's split between **LP Rewards** (you, the liquidity providers), **Protocol** (development and maintenance; for a Token Factory token with a community pool of its own, that share goes to the token's community pool) and **Buyback & Burn**. The Buyback & Burn share is taken in the coin you swap in and sent to the Burner: BZE and Token Factory tokens are burned as they are at the next burn, while bridged coins, which can't be destroyed here, are locked away for good instead. Whoever creates a pool picks its fee and split, and after that a governance vote can change them for that pool. The page always shows the values in force today; see [DEX Parameters](../../overview/parameters/dex.md#pool-swap-fees-are-set-per-pool).
 
 Some pools also show a **Supported by BZE Community** box. It means the BZE Community validator on the other token's home chain puts its whole commission towards keeping this pool deep. If you hold that token on its home chain, **Delegate to BZE Community** lets you stake it there, earning staking rewards while helping this pool.
 
@@ -82,6 +82,8 @@ Your locked shares then appear under **Your Shares**, which is tagged **Boosted*
 
 * **Claim** collects the boost rewards you've earned so far.
 * **Unlock** starts the unlock period for your shares in that reward. They come back after the waiting time, and the countdown shows under **Your Shares** until they do.
+
+Some rewards also count as voting power in a DAO. When you lock into or unlock from such a reward, a note under the form says so and names the DAO. If the DAO has proposals open, the note spells out what your move does to them, for example "This reward's stake votes in DAO Guild Council. Stake you add now won't count on its 2 open proposals; the stake you already have here still counts, before or after you vote." or, when unlocking, "Leaving now lowers your votes on 2 open proposals of DAO Guild Council, and joining again won't bring them back." In short: stake that was already in place when a proposal was submitted keeps counting on it, and stake you add later counts only on later proposals. See [Staking & Earning](staking-and-earning.md) and [DAOs](../../overview/features/daos.md).
 
 Boost Rewards are simple rewards, so they're listed on the DEX's **Staking** page too (its **LP** button shows just these), and you can also follow, claim and unstake them from there.
 

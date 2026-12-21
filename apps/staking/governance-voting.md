@@ -14,7 +14,7 @@ layout:
 
 # Voting on Proposals
 
-BeeZee is run by its community. Changes to the network, such as a software upgrade, a new setting or a payment from the community pool, are put to a vote as **proposals**, and the people who stake BZE decide. Your staked BZE is your voting power, and the Staking app is where you use it.
+BeeZee is run by its community. Changes to the network, such as a software upgrade, a new setting, a payment from the community pool or lifting an emergency stop, are put to a vote as **proposals**, and the people who stake BZE decide. Your staked BZE is your voting power, and the Staking app is where you use it.
 
 ## Finding proposals
 
@@ -31,7 +31,7 @@ A short note at the top of the page explains the rules: how long voting lasts, t
 
 A proposal's page starts with its number, its status (for example **Voting** or **Passed**), its type and its title, along with when voting ends. Below that you will find:
 
-* **What it does if it passes**: a plain-language summary of the change, such as which software version it upgrades to or how many coins it sends from the community pool and to whom. **Show technical details** reveals the exact content.
+* **What it does if it passes**: a plain-language summary of the change, such as which software version it upgrades to or how many coins it sends from the community pool and to whom. A proposal can make several changes at once, and each one gets its own box with a heading such as **Software upgrade**, **Community pool spend**, **Parameter change** or **Chain change**. Emergency stops are marked **Emergency action**, with a warning sign. **Show technical details** reveals the exact content.
 * **Description**: the proposer's own explanation. Select **Show full description** to read all of it.
 * **Your vote**: your voting power and your current vote, with buttons to vote.
 * **Current tally**: how the votes split so far, and whether the proposal would pass **if voting ended now**, checked against each rule. Once voting is over, it becomes the **Final tally**.
@@ -39,6 +39,46 @@ A proposal's page starts with its number, its status (for example **Voting** or 
 * **Timeline**: when the proposal was submitted and when voting started and ends, who proposed it and the deposit behind it.
 
 Select **All proposals** to go back to the list.
+
+## Kinds of proposals you'll see
+
+Besides upgrades, new settings and community pool payments, these are among the changes you'll be asked to vote on. The type at the top of such a proposal may simply read **Other**, so the **What it does if it passes** box is where you see what it is. A **Yes** vote means you want the change to happen.
+
+### Bridge daily limits
+
+Shown under **Chain change**, starting with **Add an IBC limit for…**, **Change the IBC limit of…**, **Remove the IBC limit of…** or **Reset today's counted flow of…**. These set how much of a token can move between BeeZee and another chain over one route to another chain, in each direction, for example "2% out / 2% in per 24 h". Voting **Yes** adds, changes or removes that limit, or clears what has already been counted today so transfers can go through again. See [Transfer limits](../../using-the-apps/transfer-limits.md).
+
+### Lifting an emergency stop
+
+The [guardian](../../overview/features/guardian.md) can pull emergency brakes straight away, but it can never switch them back on: only a vote can. These proposals appear under **Chain change**, and a single proposal often lifts several brakes at once:
+
+* **Allow … to cross chains again**: the token can be sent to and received from other chains again.
+* **Reopen transfers on …**: a closed route to another chain opens again.
+* **Resume trading of …**: orders, swaps and pools with that token work again.
+* **Switch these actions back on: …** (or **Switch every paused action back on**): actions that were switched off, for example swaps or sending tokens, work again.
+* **Resume fee conversion and burning**: the network goes back to converting the fees it collects and to its automatic burn.
+
+Voting **Yes** means you think the danger has passed and things can go back to normal.
+
+### Emergency stops by vote
+
+Every brake the guardian can pull can also be pulled by a vote. These proposals are marked **Emergency action** with a warning sign, for example **Halt trading of …**, **Stop … from crossing chains**, **Close transfers on …**, **Lower the IBC limit of …**, **Switch off these actions: …** or **Pause fee conversion and burning**. Voting **Yes** pulls that brake for everyone until another vote lifts it. (A proposal can even stop the whole chain, **Stop the chain at the next block**; the validators restart it, not a vote.) Trading in a token can also be halted by an ordinary proposal, shown under **Chain change** as **Halt trading of …**; it has the same effect.
+
+{% hint style="warning" %}
+**These changes happen the moment the proposal passes.** A software upgrade waits for the block it names, but a limit, a brake or its removal takes effect as soon as the proposal passes.
+{% endhint %}
+
+### Changing the guardian
+
+Shown as a **Parameter change** of the guardian, with the new address in the table. Voting **Yes** hands the emergency brakes to that address (a single wallet, a multisig or a DAO). An empty value removes the guardian, so that only a vote can pull the brakes. To see who holds it today, check the **Guardian** page of the [BZE Explorer](https://explorer.getbze.com/guardian) (see [Guardian](../explorer/guardian.md)).
+
+### Changing pool fees
+
+Shown under **Chain change** as **Change the fees of … pools**, with one line per pool: its new fee and how that fee is split between **LP Rewards**, **Protocol** and **Buyback & Burn**. A pool's fee is always between 0.1% and 5%. Voting **Yes** applies the new fees and split to those existing pools. See [Liquidity Pools](../dex/liquidity-pools.md).
+
+{% content-ref url="../../overview/features/guardian.md" %}
+[guardian.md](../../overview/features/guardian.md)
+{% endcontent-ref %}
 
 ## Who can vote
 

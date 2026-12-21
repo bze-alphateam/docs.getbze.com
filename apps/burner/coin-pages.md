@@ -22,8 +22,8 @@ The page opens with the coin's logo, ticker and name, plus its coin ID. A green 
 
 Next to it is the coin's action button:
 
-* **Burn** followed by the ticker, for BZE, community tokens and bridged tokens.
-* **Lock** followed by the ticker, for liquidity pool (LP) tokens, which are locked forever instead of burned.
+* **Burn** followed by the ticker, for BZE and community tokens made with Token Factory.
+* **Lock** followed by the ticker, for every other coin, such as liquidity pool (LP) tokens and bridged tokens, which are locked forever instead of burned.
 
 The button opens the same burn form as the home page, with this coin already picked. See [Burning Tokens](burning-tokens.md) for how the form works.
 
@@ -37,7 +37,7 @@ The rest of the page depends on the kind of coin.
 
 **LP tokens** show **About locking LP coins**, a short note explaining that these coins are locked forever in a secure address rather than burned, and a **Forever locked** card with how much of this coin is already locked and its approximate value.
 
-**Bridged (IBC) tokens** show **About burning IBC coins**: since they come from another blockchain, the network swaps them to BZE and burns that BZE instead, and only when the token has enough liquidity paired directly with BZE. Because what gets burned is BZE, these pages don't keep a burn total of their own.
+**Bridged (IBC) tokens** show **About IBC coins**: they come from other blockchains, so BeeZee can't burn them, and they're locked forever instead, where no one can take them back. If the coin has a pool with BZE, small parts of it can be added to that pool as liquidity, which stays locked too. Like LP tokens, they show a **Forever locked** card with how much is already locked.
 
 **BZE and community tokens** show:
 
@@ -50,7 +50,9 @@ The rest of the page depends on the kind of coin.
 
 ## The next burn or lock
 
-When some of this coin is waiting in the pot, a **Next burning** card (or **Next locking**, for LP tokens) shows how much will go on the next scheduled burn, its approximate value, and the date and time it happens in your local time.
+When some of this coin is waiting in the pot, a **Next burning** card (or **Next locking**, for coins that are locked) shows how much will go on the next scheduled burn, its approximate value, and the date and time it happens in your local time.
+
+While burning is paused, the card shows **Paused** instead of the date. Hover over it to read why: the coins wait in the burner and are burned right after it resumes. See [When burning is paused](burning-tokens.md#when-burning-is-paused).
 
 ## The raffle section
 

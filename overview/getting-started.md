@@ -41,5 +41,6 @@ Each app has its own guide:
 * [**Token Factory**](../apps/token-factory/README.md) — create your own token in seconds, no coding required.
 * [**Burner**](../apps/burner/README.md) — take part in community token burns and burning raffles.
 * [**Communities**](../apps/communities/README.md) — discover and support projects built on BeeZee.
+* [**BeeZee DAO**](../apps/dao/README.md) — follow the DAOs on BeeZee, vote and make proposals in the ones you belong to.
 
-Moving between them is easy: every app's header has an **Apps** menu (inside the menu button on a phone) that links to the others: the website, DEX, Staking, Burner, Factory, Communities and the Explorer. Each one opens in a new tab.
+Moving between them is easy: every app's header has an **Apps** menu (inside the menu button on a phone) that links to the others: the website, DEX, Staking, Burner, Factory, Communities, DAO and the Explorer. Each one opens in a new tab.

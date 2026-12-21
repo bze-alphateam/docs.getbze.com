@@ -14,7 +14,7 @@ layout:
 
 # Overview
 
-BeeZee (BZE) is a community-driven blockchain built to make decentralized tools simple to use. Rather than chasing complexity, the project focuses on a handful of practical, self-serve solutions — trading, staking, token creation, and more — that anyone can use straight from a wallet, without middlemen.
+BeeZee (BZE) is a community-driven blockchain built to make decentralized tools simple to use. Rather than chasing complexity, the project focuses on a handful of practical, self-serve solutions — trading, staking, token creation, DAOs, and more — that anyone can use straight from a wallet, without middlemen.
 
 ## A community-driven ecosystem
 
@@ -28,6 +28,7 @@ The aim is an ecosystem where decentralized solutions are approachable — where
 * **Fast and low-cost** — quick transactions and small fees, suited to everyday use.
 * **Interoperable** — BZE and the tokens created on it can move to and from other blockchains.
 * **Built for any token** — a project can run on BeeZee using its own token for everyday fees, so its app can feel like it has a blockchain of its own.
+* **Run together** — a club, a team or a token's community can set up a [DAO](features/daos.md): a group with a shared treasury that decides by vote.
 
 ## The $BZE coin
 

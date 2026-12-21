@@ -33,7 +33,7 @@ You don't need a wallet to use it. Paste an address, a transaction or a block nu
 
 ## Finding your way around
 
-The menu at the top takes you to **Blocks**, **Transactions**, **Validators**, **Tokens**, **Proposals** and **Parameters**. The **BZE apps** menu next to it jumps to the DEX, Staking, Burner, Factory and Communities apps.
+The menu at the top takes you to **Blocks**, **Transactions**, **Validators**, **Tokens**, **Cross-chain**, **Proposals**, **DAOs** and **Parameters**. The **Apps** menu next to it jumps to the website, the Staking, DEX, Burner, Factory, Communities and DAO apps, and these docs. The **Guardian** page is linked from the footer of every page.
 
 The home page gives you the pulse of the network: a summary strip with the BZE price, the latest block height, the average block time, transactions in the last 24 hours, how much BZE is staked, the staking reward rate and the number of validators. Below it you see the **Latest blocks** and **Latest transactions** as they arrive, refreshing on their own every few seconds.
 
@@ -86,6 +86,18 @@ The light is checked once a minute, and you can hover it to see when it was last
 [governance-and-upgrades.md](governance-and-upgrades.md)
 {% endcontent-ref %}
 
+{% content-ref url="daos.md" %}
+[daos.md](daos.md)
+{% endcontent-ref %}
+
 {% content-ref url="parameters.md" %}
 [parameters.md](parameters.md)
+{% endcontent-ref %}
+
+{% content-ref url="cross-chain.md" %}
+[cross-chain.md](cross-chain.md)
+{% endcontent-ref %}
+
+{% content-ref url="guardian.md" %}
+[guardian.md](guardian.md)
 {% endcontent-ref %}

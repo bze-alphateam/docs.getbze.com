@@ -48,6 +48,10 @@ Add two tokens to a liquidity pool on the DEX and you earn a slice of the fee fr
 [liquidity-pools.md](../../apps/dex/liquidity-pools.md)
 {% endcontent-ref %}
 
+## Stake for a say in a DAO
+
+Staking can also give you a vote: a [stakers DAO](daos.md) lets everyone who stakes in the rewards it picked vote on its decisions, and the more you stake, the more your vote counts. The staking dialogs tell you when a reward votes in a DAO, and when adding or removing stake changes your votes on proposals being voted on.
+
 ## Everything in one place on the DEX
 
 The DEX's **Staking** page brings it together: BZE staking, simple rewards and compounded rewards in one list you can search and filter, with your own positions up front and a single **Claim** for everything you've earned. Each reward also has its own page, where you can see what an amount would earn before you stake it.
