@@ -61,7 +61,7 @@ Very occasionally, BeeZee ends support for a token, and the network stops execut
 * **Swaps skip it**: it disappears from the swap pickers, and routes never go through its pools.
 * **New liquidity can't be added** to its pools.
 
-Your funds are never stuck. You can still **cancel your open orders**, **remove your liquidity**, and **transfer or withdraw** the token. A halted token can't be used to pay fees, though. For the full story, including why USDC.n is being retired, see [USDC and Retired Tokens](../../overview/features/usdc-and-retired-tokens.md).
+Your funds are never stuck. You can still **cancel your open orders**, **remove your liquidity**, and **transfer or withdraw** the token. A halted token can't be used to pay fees, though. A trading halt doesn't touch transfers between chains; those have safety switches of their own, which the guardian can also pull for a token or a route. When one is in force, the **Deposit** and **Withdraw** forms tag the token or route **stopped**; see [The Guardian](../../overview/features/guardian.md#what-youll-see-in-the-apps). For the full story, including why USDC.n is being retired, see [USDC and Retired Tokens](../../overview/features/usdc-and-retired-tokens.md).
 
 {% hint style="info" %}
 If you hold a halted token in an order or a pool, there's no rush and no penalty, but nothing more will happen there. Cancel the orders and remove the liquidity whenever suits you to bring the tokens back to your wallet.

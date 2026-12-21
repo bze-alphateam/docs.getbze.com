@@ -41,7 +41,7 @@ Open any pool to see its **Pool Details**:
 * **APR**: an estimate of the yearly return for liquidity providers: the providers' share of the last day's fees, compared with the pool's size and scaled up to a year. A quiet day lowers it, a busy one raises it.
 * **Locked Forever**: liquidity that has been sent to the Burner and can never be withdrawn by anyone. It's a strong sign of commitment, because that part of the pool can't be pulled out from under traders. The **Burner** link opens the pool's LP token in the Burner app, where you can see it.
 * **Locked in Boost Rewards**: liquidity that providers have locked into simple rewards (see [Boost Rewards](#boost-rewards) below).
-* **Trading Fee**: the pool's fee on every swap, and how it's split between **LP Rewards** (you, the liquidity providers), **Protocol** (development and maintenance) and **Buyback & Burn**, which uses its share to buy back BZE and burn it.
+* **Trading Fee**: the pool's fee on every swap, and how it's split between **LP Rewards** (you, the liquidity providers), **Protocol** (development and maintenance) and **Buyback & Burn**, which uses its share to buy back BZE and burn it. Whoever creates a pool picks its fee and split, and after that a governance vote can change them for that pool. The page always shows the values in force today; see [DEX Parameters](../../overview/parameters/dex.md#pool-swap-fees-are-set-per-pool).
 
 Some pools also show a **Supported by BZE Community** box. It means the BZE Community validator on the other token's home chain puts its whole commission towards keeping this pool deep. If you hold that token on its home chain, **Delegate to BZE Community** lets you stake it there, earning staking rewards while helping this pool.
 
