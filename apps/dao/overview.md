@@ -23,7 +23,7 @@ BeeZee DAO is the app where you follow and take part in them. Here's what you'll
 * **My DAOs**: with a wallet connected, a switch that narrows the list to the DAOs you're part of.
 * **Your voting power**: on each DAO's page, how much your vote weighs there and on each open proposal.
 
-The menu has one item, **DAOs**, which takes you back to the list from anywhere in the app. Creating a new DAO happens in [Token Factory](../token-factory/README.md), not here.
+The menu has one item, **DAOs**, which takes you back to the list from anywhere in the app. New DAOs are created in [Token Factory](../token-factory/README.md) (see [Creating a DAO](creating-a-dao.md)); a SubDAO of a DAO you run is created here (see [SubDAOs](running-a-dao.md#subdaos)).
 
 ## Two kinds of DAO
 

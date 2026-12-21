@@ -77,7 +77,7 @@ A DAO is run in one of two ways:
 * **By its voters.** It has **no admin**: every change, every payment, goes through a proposal and a vote.
 * **By an admin.** A person, or another DAO, can act for the DAO at once, without a vote. An admin can do **almost anything** the DAO can, including **spending its treasury** and changing its rules and members. What it can't do as the DAO is give another account permission to act for the DAO, pay another account's fees, or use a permission another account gave the DAO: only a proposal the voters pass can do those. The voters can't remove an admin.
 
-An admin hands the DAO over in two steps: it **nominates** a new admin, and the nominee **accepts**. An admin can also hand the DAO **to its voters** for good; from then on, it has no admin. A DAO that is run by another DAO is called its **SubDAO**.
+An admin hands the DAO over in two steps: it **nominates** a new admin, and the nominee **accepts**. An admin can also hand the DAO **to its voters**, and can't undo it: from then on the DAO has no admin, unless its voters later pass a proposal that nominates one and the nominee accepts. A DAO that is run by another DAO is called its **SubDAO**.
 
 {% hint style="warning" %}
 **Check who's in charge before you put money in.** On every DAO's page in the DAO app, the **Who controls it** box shows whether the DAO has an admin and who it is. If it says **No admin**, only its voters decide. If it has an admin, that admin can spend the treasury without asking anyone.

@@ -117,7 +117,7 @@ While a nomination is pending, the card shows who was nominated, and **Withdraw 
 This hands the DAO to its voters at once, with no accept step, and you can't take it back: from then on, only proposals its voters pass can change it. It needs voters who can vote right now (at least one member, or for stakers, someone staking in its rewards) and no pending nomination. Tick **I understand I lose every admin power over** the DAO, type **confirm**, and select **Hand to its voters**.
 
 {% hint style="danger" %}
-**You can't take it back.** Once you've handed the DAO to its voters, you're no longer its admin, and nothing you do can change that. Only the voters could give the DAO an admin again, by passing a **Change admin** proposal.
+**You can't take it back.** Once you've handed the DAO to its voters, you're no longer its admin, and nothing you do can change that. From then on the DAO has no admin, unless its voters later pass a **Change admin** proposal that nominates one and the nominee accepts.
 {% endhint %}
 
 {% hint style="success" %}
