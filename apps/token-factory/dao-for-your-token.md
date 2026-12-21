@@ -22,11 +22,16 @@ DAOs are created here in Token Factory and run in the [BeeZee DAO](../dao/README
 
 Every token's page has **Create a DAO for TICKER** in its **Rewards** group, and anyone can use it, not only the token's admin. It sets up a stakers DAO: the people who stake the token vote, with voting power equal to their stake.
 
-**Who votes.** The token's rewards where people stake exactly this token and the unstaking lock is at least **5 days** at the time of writing: its **Compounded reward** (the holders pool) and up to **5 Simple rewards** (staking programs). The item lists them, for example **Voted by the stakers of: Compounded reward, Simple reward #12**, with the total staked. If more than 5 simple rewards qualify, the ones with the most stake are used, and the item says so.
+**Who votes.** The token's rewards where people stake exactly this token and the unstaking lock is at least **5 days** at the time of writing: its **Compounded reward** (the holders pool) and up to **5 Simple rewards** (staking programs) at the time of writing (see [DAO Parameters](../../overview/parameters/dao.md#who-can-vote)). The item lists them, for example **Voted by the stakers of: Compounded reward, Simple reward #12**, with the total staked. If more than 5 simple rewards qualify, the ones with the most stake are used, and the item says so.
 
-* **No reward qualifies yet.** The item says **No reward of TICKER can vote yet** and why, for example a reward whose lock is too short. It points you to **Make TICKER stakable** (a compounded reward) and links to **Create a simple reward with at least 5 days of lock**. Rewards with a shorter lock can never count, and a reward's lock can't be changed later, so pick a long enough one when you create it.
+* **No reward qualifies yet.** The item says **No reward of TICKER can vote yet**, and what to do:
+  * If the token isn't stakable yet, it adds **Make it stakable first (above).**: the **Make TICKER stakable** item just above it creates the compounded reward.
+  * If the token has rewards whose lock is too short, it lists each one with its lock and the lock it needs, and links to **Make TICKER stakable**.
+
+  Either way it also links to **Create a simple reward with at least 5 days of lock**. Rewards with a shorter lock can never count, and a reward's lock can't be changed later, so pick a long enough one when you create it.
 * **Nobody stakes yet.** The item says **Nobody stakes TICKER yet. The DAO needs an admin until someone does.** You can still create the DAO, but the wizard won't let you pick **Nobody: its voters decide** as its admin, because a DAO without an admin has to be able to vote from day one.
-* **The token already has a DAO.** If the token is run by a DAO, the item says so (**This token is run by DAO** and its name). Every DAO that already votes with the token's stakers is listed as **Voted by its stakers:** with a link to it, and the button then reads **Create another DAO**.
+* **A DAO already votes with these stakers.** Every such DAO is listed as **Voted by its stakers:** with a link to it, and the button reads **Create another DAO** instead of **Create**.
+* **The token is run by a DAO.** The item adds a line, **This token is run by DAO** and its name. The button doesn't change.
 
 Select **Create** to open the DAO wizard with your token already picked. The **Voters** step starts with the qualifying rewards ticked; you can untick some or tick others, but the token itself is fixed. The other steps, the DAO's name, its admin and its voting rules, are the same as for any DAO.
 
