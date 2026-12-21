@@ -144,7 +144,7 @@ When the token has fee settings of its own, chosen by whoever controls it in Tok
 A line under the group says where the money goes: the transfer fees and network fee surcharges paid in the token go to its community pool, or are burned when it has none. The community pool also collects the share of the token's trading fees that would otherwise fund BeeZee's own community pool: when someone sells the token in one of its liquidity pools, that share of the fee, paid in the token, lands in the token's community pool. When the token has no community pool, only the transfer fees and surcharges are burned: that share of the trading fees goes to BeeZee's own community pool, as for any other coin. If a token has none of these settings, the **Fees** group doesn't appear at all.
 
 {% hint style="info" %}
-**Fees have limits.** The transfer fee can be at most 5% and the network fee surcharge at most 200%. Whoever controls the token (see **Supply control**) can change them, or the community pool, and a change applies right away. Once control is given up for good, the settings stay as they are, unless a governance vote appoints a new admin.
+**Fees have limits.** The transfer fee can be at most 5% and the network fee surcharge at most 200%. Whoever controls the token (see **Supply control**) can change them, or the community pool, and a change applies right away. Once control is given up for good, the settings stay as they are.
 {% endhint %}
 
 On the gaming guild's page, **Token details** might show a community pool holding 12,000 GUILD, all of it from fees members paid in $GUILD.

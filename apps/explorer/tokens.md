@@ -38,7 +38,7 @@ Open any token for its full picture.
 * **Cross-chain limits**: for a token with transfer limits, how much of it may still cross each route today, with **All cross-chain limits** linking to the [Cross-chain page](cross-chain.md).
 * **About**: the description, the number of decimals and, for a Factory token, its **Admin**: the account that can mint, burn and change the branding, or **Renounced**.
 * **Top holders**: who holds the most, with **Show all holders** for the full list.
-* **Recent activity**: the latest transfers, mints and burns of the token, plus the moments that matter for trust: **Admin changed to …**, **Admin renounced: nobody can mint any more**, **Minting turned off for good**, **Governance gave control to …** (when a governance vote handed the token to a new admin, such as a DAO) and **Settings changed: …**.
+* **Recent activity**: the latest transfers, mints and burns of the token, plus the moments that matter for trust: **Admin changed to …**, **Admin renounced: nobody can mint any more**, **Minting turned off for good**, **Governance gave control to …** and **Settings changed: …**.
 
 If the guardian has blocked a token from crossing chains, its page says so in an orange **… is blocked from crossing chains** box, with a link to the [Guardian page](guardian.md).
 
