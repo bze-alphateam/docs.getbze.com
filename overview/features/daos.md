@@ -16,7 +16,7 @@ layout:
 
 A **DAO** is a group that owns money together and decides by vote. On BeeZee every DAO has its own **treasury**, a shared wallet that nobody holds the keys to. When the group passes a decision, the network carries it out by itself: it pays from the treasury, changes the DAO's rules or members, or acts for a token the DAO runs. No treasurer has to press "send", and nobody can run off with the funds.
 
-You can browse every DAO, vote and make proposals in the [DAO app](https://dao.getbze.com), and create a DAO of your own in the [Token Factory](https://factory.getbze.com/dao/new).
+You can browse every DAO, vote and make proposals in the [DAO app](https://dao.getbze.com), and create a DAO of your own in the [Token Factory](https://factory.getbze.com/dao/new). The [BeeZee DAO guide](../../apps/dao/overview.md) walks you through the app.
 
 {% hint style="success" %}
 **For example.** A book club sets up a DAO for its seven members. Members chip in to its treasury, and when someone proposes "buy next month's books", the others vote. Once the vote passes, the treasury pays the bookshop. Nobody has to trust one person with the club's money.
@@ -85,24 +85,24 @@ An admin hands the DAO over in two steps: it **nominates** a new admin, and the 
 
 ## Creating a DAO
 
-Anyone can create a DAO in the [Token Factory](https://factory.getbze.com/dao/new). A short guided form asks who votes, the DAO's name, who can change it without a vote (nobody, you for now, or another address or DAO) and how decisions are made. Ready-made rule sets get you started, and you can adjust every number.
+Anyone can create a DAO in the [Token Factory](https://factory.getbze.com/dao/new). A short guided form ([Creating a DAO](../../apps/dao/creating-a-dao.md) walks you through it) asks who votes, the DAO's name, who can change it without a vote (nobody, you for now, or another address or DAO) and how decisions are made. Ready-made rule sets get you started, and you can adjust every number.
 
 Creating a DAO costs a one-time **creation fee**: **50,000 BZE**, sent to be burned, at the time of writing (both the amount and where it goes are network settings). Like other feature fees, it can be paid in your preferred fee token (see [Any Token as a Fee Token](fee-token.md)).
 
-A token's page in the Token Factory also offers **Create a DAO for** that token: a stakers DAO that the token's stakers vote in. Anyone can start one, as long as the token has a reward people stake it in with an unstaking time of at least 5 days; if it doesn't, the page says why and links to creating one.
+A token's page in the Token Factory also offers **Create a DAO for** that token (see [A DAO for Your Token](../../apps/token-factory/dao-for-your-token.md)): a stakers DAO that the token's stakers vote in. Anyone can start one, as long as the token has a reward people stake it in with an unstaking time of at least 5 days; if it doesn't, the page says why and links to creating one.
 
 {% hint style="info" %}
 DAO transactions are signed in a way a **Ledger** can't approve yet. To vote, propose or create a DAO, use a software wallet.
 {% endhint %}
 
 {% hint style="info" %}
-**The numbers here can change.** The member and program limits, the unstaking time, the retry window, the expedited wait and the creation fee are network settings that governance can change. To see what's set right now, open the **DAOs** group on the [Chain parameters](https://explorer.getbze.com/parameters?group=dao) page of the BZE Explorer.
+**The numbers here can change.** The member and program limits, the unstaking time, the retry window, the expedited wait and the creation fee are network settings that governance can change. To see what's set right now, open the **DAOs** group on the [Chain parameters](https://explorer.getbze.com/parameters?group=dao) page of the BZE Explorer. [DAO Parameters](../parameters/dao.md) explains each one.
 {% endhint %}
 
 ## Where to find DAOs
 
-* The [DAO app](https://dao.getbze.com) lists every DAO, with **My DAOs** for the ones you're in. Each DAO has its own page with its treasury, who controls it, who votes, its proposals and its history.
-* The [BZE Explorer](https://explorer.getbze.com/daos) shows every DAO and its proposals too.
+* The [DAO app](https://dao.getbze.com) lists every DAO, with **My DAOs** for the ones you're in. Each DAO has its own page with its treasury, who controls it, who votes, its proposals and its history. See [Finding and Joining DAOs](../../apps/dao/finding-daos.md).
+* The [BZE Explorer](https://explorer.getbze.com/daos) shows every DAO and its proposals too. See [DAOs in the explorer](../../apps/explorer/daos.md).
 
 A DAO is also how a community can run itself on BeeZee:
 

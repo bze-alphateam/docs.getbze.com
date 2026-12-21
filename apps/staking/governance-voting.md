@@ -70,7 +70,7 @@ Every brake the guardian can pull can also be pulled by a vote. These proposals 
 
 ### Changing the guardian
 
-Shown as a **Parameter change** of the guardian, with the new address in the table. Voting **Yes** hands the emergency brakes to that address (a single wallet, a multisig or a DAO). An empty value removes the guardian, so that only a vote can pull the brakes. To see who holds it today, check the **Emergency status** page of the [BZE Explorer](https://explorer.getbze.com/emergency).
+Shown as a **Parameter change** of the guardian, with the new address in the table. Voting **Yes** hands the emergency brakes to that address (a single wallet, a multisig or a DAO). An empty value removes the guardian, so that only a vote can pull the brakes. To see who holds it today, check the **Guardian** page of the [BZE Explorer](https://explorer.getbze.com/guardian) (see [Guardian](../explorer/guardian.md)).
 
 ### Changing pool fees
 

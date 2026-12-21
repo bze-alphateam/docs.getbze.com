@@ -14,7 +14,7 @@ layout:
 
 # BeeZee DAO
 
-BeeZee DAO is where groups on BeeZee decide together. Every DAO has its own page: who controls it, who votes, the rules its votes follow, the money in its treasury and everything it has done. Browse any DAO without a wallet, and connect one to see the DAOs you belong to and your voting power in each.
+BeeZee DAO is where groups on BeeZee decide together. Every DAO has its own page: who controls it, who votes, the rules its votes follow, the money in its treasury and everything it has done. Browse any DAO without a wallet, and connect one to see the DAOs you belong to and your voting power in each. New to DAOs? [DAOs](../../overview/features/daos.md) explains what they are and how their votes work.
 
 [**Open BeeZee DAO →**](https://dao.getbze.com/)
 

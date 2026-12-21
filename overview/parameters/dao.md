@@ -14,7 +14,7 @@ layout:
 
 # DAO Parameters
 
-A **DAO** is an organisation that lives on BeeZee: it has its own treasury, and its voters decide together what it does with a proposal and a vote. You create a DAO in [Token Factory](https://factory.getbze.com) and run it in the [DAO app](https://dao.getbze.com). Each DAO picks its own rules, such as who can propose, how long a vote lasts and how many votes a proposal needs. The network settings on this page are the outer limits every DAO's rules have to fit inside. On the BZE Explorer they're under [DAOs](https://explorer.getbze.com/parameters#dao).
+A **DAO** is an organisation that lives on BeeZee: it has its own treasury, and its voters decide together what it does with a proposal and a vote. You create a DAO in [Token Factory](https://factory.getbze.com) and run it in the [DAO app](https://dao.getbze.com). Each DAO picks its own rules, such as who can propose, how long a vote lasts and how many votes a proposal needs. The network settings on this page are the outer limits every DAO's rules have to fit inside. How DAOs work is explained in [DAOs](../features/daos.md). On the BZE Explorer they're under [DAOs](https://explorer.getbze.com/parameters#dao).
 
 {% hint style="info" %}
 Values are shown **at the time of writing**. Governance can change them, so check the [Chain parameters](https://explorer.getbze.com/parameters) page or a block explorer for the current ones. The DAO app always reads the current values before you sign.
