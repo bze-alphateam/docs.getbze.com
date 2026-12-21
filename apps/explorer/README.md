@@ -25,3 +25,7 @@ The BZE Explorer is the window onto everything happening on BeeZee: every block,
 {% content-ref url="validators-hall-of-fame.md" %}
 [validators-hall-of-fame.md](validators-hall-of-fame.md)
 {% endcontent-ref %}
+
+{% content-ref url="daos.md" %}
+[daos.md](daos.md)
+{% endcontent-ref %}
