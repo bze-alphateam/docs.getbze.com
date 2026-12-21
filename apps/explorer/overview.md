@@ -86,6 +86,10 @@ The light is checked once a minute, and you can hover it to see when it was last
 [governance-and-upgrades.md](governance-and-upgrades.md)
 {% endcontent-ref %}
 
+{% content-ref url="daos.md" %}
+[daos.md](daos.md)
+{% endcontent-ref %}
+
 {% content-ref url="parameters.md" %}
 [parameters.md](parameters.md)
 {% endcontent-ref %}

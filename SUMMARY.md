@@ -78,6 +78,7 @@
   * [Accounts](apps/explorer/accounts.md)
   * [Tokens](apps/explorer/tokens.md)
   * [Governance & Upgrades](apps/explorer/governance-and-upgrades.md)
+  * [DAOs](apps/explorer/daos.md)
   * [Chain Parameters](apps/explorer/parameters.md)
 * [BZE Hub](apps/hub/README.md)
   * [Overview](apps/hub/overview.md)
