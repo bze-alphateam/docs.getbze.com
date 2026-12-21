@@ -73,11 +73,11 @@ Under an order, the transaction page tells you what the order book did with it, 
 
 * **Filled right away: 600 BZE for 7.5 USDC with …**: the part that matched waiting orders at once, and whose orders it matched.
 * **… still waiting on the order book · order #…**: the rest became an order of its own. Later the line says whether it has **since filled** or was **since cancelled**.
-* **Added 400 BZE to your order at this price; it now rests as order #… (total 1,000 BZE), at the back of the queue**: you already had an order at exactly this price, so the new amount joined it instead of opening a second one.
+* **Added 400 BZE to your order at this price; it now rests as order #… (total 1,000 BZE), at the back of the queue**: you already had an order at exactly this price, so the new amount joined it instead of opening a second one. "At the back of the queue" means your combined order now waits behind the other orders at that price.
 * **Stopped after the most fills one order can take (…); … was not filled and … was sent back. Send another order for the rest.**: one order can only match a limited number of waiting orders (see **Most fills per order** on the [Parameters page](parameters.md)). The rest came straight back to your wallet in the same transaction.
 * **The rest was below the minimum order: … sent back.**: the leftover was too small to wait on the order book, so it came back to you.
 
-If the order book has not handled the order yet, the page says **The order book processes this at the end of the block; the outcome will appear here.** and fills in on its own. To see everything one account did, open the account instead: see [Accounts](accounts.md).
+Orders are matched inside their own transaction, so the outcome is known as soon as the transaction is in a block. If you open the page before the explorer has caught up with it, you may briefly see **The order book processes this at the end of the block; the outcome will appear here.** That only means the explorer has not read the outcome yet: the page fills it in by itself a moment later. To see everything one account did, open the account instead: see [Accounts](accounts.md).
 
 {% content-ref url="accounts.md" %}
 [accounts.md](accounts.md)

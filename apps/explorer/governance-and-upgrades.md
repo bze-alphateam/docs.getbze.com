@@ -53,7 +53,7 @@ This is a record most explorers never keep, and it matters to you as a delegator
 
 ## Emergency halts
 
-In an emergency, the [guardian](../../overview/features/guardian.md) or a governance vote can stop the whole chain at the next block. There is no proposal to vote on and no new version announced in advance: the network simply stops, and it restarts only when validators holding more than two thirds of the voting power come back, usually with new software that fixes the problem.
+In an emergency, the [guardian](../../overview/features/guardian.md) or a governance vote can stop the whole chain at the next block. When the guardian does it, there is no proposal to vote on and no new version announced in advance: the network simply stops at once. Either way, the network restarts only when validators holding more than two thirds of the voting power come back, usually with new software that fixes the problem.
 
 The explorer follows it like an upgrade:
 
