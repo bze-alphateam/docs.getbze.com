@@ -33,7 +33,7 @@ Above the list you can narrow it down:
 The list is split into numbered pages, with a line under it like "1–20 of 24 DAOs".
 
 {% hint style="info" %}
-**Reduced list.** The list normally comes from BZE Scan, the service behind the explorer. If BZE Scan isn't answering, the app falls back to reading the list straight from the network and tells you so: until it's back there's no search, no type filter and no open-proposal counts, and you move through pages with **‹ Prev** and **Next ›**. **Retry** tries BZE Scan again.
+**Reduced list.** The list normally comes from BZE Scan, the service behind the explorer. If BZE Scan isn't answering, the app falls back to reading the list straight from the network and tells you so: until it's back there's no search, no type filter and no open-proposal counts, you move through pages with **‹ Prev** and **Next ›**, and **My DAOs** lists only the DAOs you run. **Retry** tries BZE Scan again.
 {% endhint %}
 
 ## My DAOs
@@ -119,11 +119,11 @@ With a wallet connected, the **Your voting power** card shows where you stand:
 
 * Your role: **Member** or **Not a member** in a member list, **Staker** or **No stake** in a stakers DAO.
 * Your vote: **1 vote** as a member, your staked amount as a staker, or **No vote**.
-* **On open proposals**: each proposal being voted on, with what your vote counts for on it and how you voted (**Can vote** or **Not voted** if you haven't yet).
+* **On open proposals**: each proposal being voted on, with what your vote counts for on it. As a staker you see your weight on it, and how you voted once you have. As a member you see how you voted (**Yes**, **No** or **Abstain**), **Not voted** if you haven't voted on it yet, or **Can vote** when the app couldn't read your past votes and so can't tell whether you've voted.
 * **Your votes here**: your votes on this DAO's earlier proposals.
 
 {% hint style="info" %}
-**New stake doesn't count on proposals already open.** When a proposal starts, it takes a snapshot of who can vote and how much each vote weighs. Stake you add afterwards counts on every proposal submitted from then on, but not on the ones already open: the card tells you when only part of your stake counts on a proposal, or none of it. The same goes for members: if you were added after a proposal started, you can't vote on that one.
+**New stake doesn't count on proposals already open.** Stake you held when a proposal was submitted keeps counting on it; only what you add afterwards waits for the next proposal. When a proposal starts, it takes a snapshot of who can vote and how much each vote weighs, so stake you add afterwards counts on every proposal submitted from then on, but not on the ones already open: the card tells you when only part of your stake counts on a proposal, or none of it. The same goes for members: if you were added after a proposal started, you can't vote on that one.
 {% endhint %}
 
 ### Treasury
@@ -144,7 +144,7 @@ How you join depends on how the DAO votes.
 
 Members are added by a passed proposal, so joining means getting a proposal to add you voted through:
 
-* If the DAO lets **Anyone** propose, its **Who votes** card shows **Request to join** while your wallet is connected. It opens a new proposal that adds you as a member, already filled in. Submit it, and the members vote on it.
+* If the DAO lets **Anyone** propose, its **Who votes** card shows **Request to join**. You see it when your wallet is connected, you're not on the member list yet, and the DAO can take a new proposal right now (it can't while it has no voters, or while it already has as many proposals in voting as it allows). It opens a new proposal that adds you as a member, already filled in. Submit it, and the members vote on it.
 * If only members can propose, ask a member to propose adding you. Share your address with them; the proposal they make adds it to the list.
 
 Say you want to join the book club's DAO: search for it by name, open its page and read its rules under **See governance rules**. If anyone can propose, use **Request to join**; otherwise ask one of the members to propose you.
