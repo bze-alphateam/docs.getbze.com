@@ -64,6 +64,14 @@ Joining a program from **Ways to earn TICKER** works the same way, with a **Stak
 **Unstaking takes everything out, and may not be instant.** Your whole stake leaves the program and stops earning the moment you unstake. Check the unlock time before you confirm.
 {% endhint %}
 
+{% hint style="success" %}
+**For example.** The gaming guild runs a 30-day campaign: stake the **GUILD/BZE LP** token, earn a daily **$GUILD** prize. On the $GUILD page, it shows up under **Ways to earn GUILD**. You add liquidity to the $GUILD–BZE pool in the **Trade** section, and stake the LP tokens you got right from the program's card. From then on, you claim your $GUILD now and then on the DEX's staking page.
+{% endhint %}
+
+{% content-ref url="../dex/staking-and-earning.md" %}
+[staking-and-earning.md](../dex/staking-and-earning.md)
+{% endcontent-ref %}
+
 ## Programs that vote in a DAO
 
 A program can also be how a [stakers DAO](../../overview/features/daos.md) votes: everyone staking in it gets a say in that DAO, weighted by their stake. One program can vote in several DAOs, and a DAO can only pick programs whose unlock time is at least **5 days**, at the time of writing (check the **DAOs** group on the [Chain parameters](https://explorer.getbze.com/parameters?group=dao) page of the BZE Explorer).
@@ -81,12 +89,12 @@ Here's what happens to your votes:
 * **Stake you add later counts only on proposals submitted after it**, whether it's your first stake or a top-up. Topping up never takes away the votes of the stake you already had.
 * **Unstaking while a vote is on takes your stake out** of the open proposals, even if you've already voted, and staking again doesn't bring it back on them. Once a proposal's voting time is over its result is final, so unstaking then changes nothing on it.
 
-{% hint style="success" %}
-**For example.** The gaming guild runs a 30-day campaign: stake the **GUILD/BZE LP** token, earn a daily **$GUILD** prize. On the $GUILD page, it shows up under **Ways to earn GUILD**. You add liquidity to the $GUILD–BZE pool in the **Trade** section, and stake the LP tokens you got right from the program's card. From then on, you claim your $GUILD now and then on the DEX's staking page.
+{% hint style="info" %}
+The notices need BZE Scan, the service behind the explorer. If it isn't answering, the dialogs show no notice, but the rules above still apply.
 {% endhint %}
 
-{% content-ref url="../dex/staking-and-earning.md" %}
-[staking-and-earning.md](../dex/staking-and-earning.md)
+{% content-ref url="../../overview/features/daos.md" %}
+[daos.md](../../overview/features/daos.md)
 {% endcontent-ref %}
 
 Running a program of your own? Token Factory walks you through it:

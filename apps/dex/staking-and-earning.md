@@ -116,7 +116,7 @@ Here's what happens to your votes:
 * **Unstaking or exiting while a vote is on takes that stake out** of the open proposals, even if you've already voted, and staking again doesn't bring it back on them. Once a proposal's voting time is over its result is final, so leaving then changes nothing on it.
 
 {% hint style="success" %}
-**For example.** You stake **$GUILD** in the guild's compounded reward, which the guild's DAO votes with. The DAO is voting on this season's tournament prizes, and you'd like to add more $GUILD. The **Add** dialog warns you the extra won't count on that vote, but the $GUILD you already had still does. You vote, top up, and your bigger stake counts from the next proposal on. Exiting before the vote ends would take your stake out of it.
+**For example.** You stake **$GUILD** in the guild's compounded reward, which the guild's DAO votes with. The DAO is voting on this season's tournament prizes, and you'd like to add more $GUILD. The **Add** dialog warns you the extra won't count on that vote, but the $GUILD you already had still does. Whether you top up before or after you vote, your vote counts what you had, and your bigger stake counts from the next proposal on. Exiting before the vote ends would take your stake out of it.
 {% endhint %}
 
 {% hint style="info" %}

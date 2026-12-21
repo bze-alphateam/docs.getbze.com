@@ -82,7 +82,11 @@ Here's what happens to your votes:
 * **Unstaking while a vote is on takes your stake out** of the open proposals, even if you've already voted, and staking again doesn't bring it back on them. Once a proposal's voting time is over its result is final, so unstaking then changes nothing on it.
 
 {% hint style="success" %}
-**For example.** The gaming guild's DAO votes with the **$GUILD** holders pool, and it's voting on this season's tournament prizes. You'd like to stake more $GUILD, and the **Stake more** dialog warns you the extra won't count on that vote, while the $GUILD you already stake still does. So you vote first, then stake more: your bigger stake counts from the next proposal on.
+**For example.** The gaming guild's DAO votes with the **$GUILD** holders pool, and it's voting on this season's tournament prizes. You'd like to stake more $GUILD, and the **Stake more** dialog warns you the extra won't count on that vote, while the $GUILD you already stake still does. You can stake more now or after you vote: either way your vote on the prizes counts what you had, and your bigger stake counts from the next proposal on.
+{% endhint %}
+
+{% hint style="info" %}
+The notices need BZE Scan, the service behind the explorer. If it isn't answering, the dialogs show no notice, but the rules above still apply.
 {% endhint %}
 
 {% content-ref url="../../overview/features/daos.md" %}
