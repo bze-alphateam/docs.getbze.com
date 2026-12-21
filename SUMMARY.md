@@ -26,6 +26,7 @@
     * [Rewards](overview/parameters/rewards.md)
     * [Burner](overview/parameters/burner.md)
     * [CoinTrunk](overview/parameters/cointrunk.md)
+    * [DAO](overview/parameters/dao.md)
 
 ## Using the Apps
 

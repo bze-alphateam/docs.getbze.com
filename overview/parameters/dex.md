@@ -51,31 +51,44 @@ Values are shown **at the time of writing**. Governance can change them, so chec
 
 ## Extra gas for orders
 
-Orders aren't matched the moment you send them. They wait in a short **queue** and the network works through it at the end of each block. These settings add extra gas, and so a slightly larger network fee, to keep that queue moving when it gets busy.
+An order is matched **the moment you send it**, inside your own transaction: what fills, fills straight away, and anything left over rests in the book or comes back to you before the transaction ends. These settings add extra gas, and so a slightly larger network fee, only where an order asks the network for unusual work.
 
-| Setting                         | What it does                                                                                                                                    | At the time of writing                                 |
-| ------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------ |
-| **Free queue length**           | How many orders can wait in the queue before new orders start paying extra.                                                                     | 100 orders                                             |
-| **Busy-queue surcharge**        | Extra gas for a new order, for every order waiting beyond the free length. The busier the queue, the more a new order costs.                   | 25,000 gas per order over the limit                    |
-| **Queue check**                 | Extra gas for every waiting order in the same market that the network checks to make sure your price is valid.                                  | 5,000 gas per waiting order                            |
-| **Filling orders**              | Extra gas when you fill orders from the book, once to start and again for each order you fill, growing with every order in the batch.           | 5,000 gas, then more per order                          |
-| **Orders handled per block**    | How many queued orders the network settles in each block. Anything left over is settled in the next one.                                        | 500 orders                                             |
+| Setting                         | What it does                                                                                                                                                                                                 | At the time of writing                    |
+| ------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ----------------------------------------- |
+| **Price level crowding**        | How many different people can have orders waiting at one price, on one side of a market, before someone **new** joining that price pays extra.                                                             | 500 people                                |
+| **Extra gas per extra trader**  | Extra gas for that new order, for every trader at that price above the limit. Adding to your own order at a price where you already wait never pays it, and no order is ever refused.                       | 25,000 gas per trader over the limit      |
+| **Most fills per order**        | The most waiting orders one order can match. If yours would match more, it stops there and the rest of your coins come straight back to you in the same transaction. You can simply send it again.          | 500 orders                                |
+| **Filling orders**              | Extra gas when you fill orders from the book, once to start and again for each order you fill, growing with every order in the batch.                                                                       | 5,000 gas, then more per order            |
 
-**Who they affect.** On a normal day, almost nobody: the queue is short and empties every block, so a regular order pays no surcharge. They matter when someone floods the order book: each extra order costs more than the last, so spamming gets expensive fast while everyday traders stay unaffected.
+**Who they affect.** On a normal day, almost nobody: a price with hundreds of different traders waiting on it is rare, and a regular order fills well within the fill limit. They matter when someone floods one price with orders from many addresses: each newcomer pays more, so spamming gets expensive fast while everyday traders stay unaffected.
 
-**What it costs.** At the minimum gas price, 25,000 gas is about 0.00025 BZE. Even an order placed when the queue is 40 orders over the limit pays only about 0.01 BZE extra.
+**What it costs.** At the minimum gas price, 25,000 gas is about 0.00025 BZE. Even an order joining a price 40 traders over the limit pays only about 0.01 BZE extra.
 
 {% hint style="success" %}
-**For example.** A bot sends hundreds of tiny $GUILD orders in one block. The first hundred cost a normal network fee. After that, each new order pays 25,000 more gas than the one before it, so the bot soon can't fit more into the block, while a guild member's single order a few blocks later pays the normal fee again.
+**For example.** A bot spreads tiny $GUILD buy orders over hundreds of new addresses, all at the same price. Once more than 500 of them wait there, every new address joining that price pays more gas than the one before it, so the flood soon costs the bot real money. A guild member who already has an order at that price can add to it for the normal fee, and anyone placing an order at a different price isn't affected at all.
 {% endhint %}
 
 ## Pool swap fees are set per pool
 
-A liquidity pool's **swap fee**, and how it's split between liquidity providers, the burner and the community treasury, isn't a network setting. Whoever creates the pool picks both, and they stay fixed for that pool's lifetime. You'll see them on every pool's page.
+A liquidity pool's **swap fee**, and how it's split between liquidity providers, the burner and the community treasury, isn't a network setting. Whoever creates the pool picks both, and you'll see them on every pool's page.
+
+After that, only a **governance vote** can change them. A proposal can set a pool's swap fee anywhere from **0.1% to 5%** and change its split, and the new values apply from the next swap. Nothing else about the pool changes: its reserves and your share of it stay exactly as they were.
 
 {% content-ref url="../../apps/dex/liquidity-pools.md" %}
 [liquidity-pools.md](../../apps/dex/liquidity-pools.md)
 {% endcontent-ref %}
+
+## Price-jump protection
+
+The network keeps a short **moving average** of every pool's price, so it always knows roughly where a price has been over the last few blocks. When a pool's price suddenly jumps far away from that average, the network stops trusting it for its own conversions until it settles.
+
+| Setting                         | What it does                                                                                                                                                                  | At the time of writing |
+| ------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------- |
+| **Pool price average**          | How quickly the average follows the price, given as a half-life in blocks. A shorter half-life follows faster.                                                                | 20 blocks              |
+| **Fee price guard**             | How far a token's BZE pool can move from its average before a creation fee you'd pay in that token (for a token, market, pool, reward or DAO) is taken in **BZE** instead.     | 10%                    |
+| **Automatic swap price guard**  | How far a pool can move from its average before the network's own automatic swaps through it, such as converting collected fees, wait and try again later.                     | 3%                     |
+
+**Who it affects.** Almost nobody, almost never. If you pay fees in your own token and its pool has just jumped, your next creation fee is simply taken in BZE, the same way as when the pool is too small. Once the price settles, fees are taken in your token again. It keeps everyone's fees fair when a price swings sharply.
 
 ## Other DEX settings
 

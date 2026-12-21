@@ -38,7 +38,7 @@ Extra gas exists for two reasons: it makes you pay fairly for the work you leave
 
 ### 3. Feature fees
 
-A few actions carry a fixed **feature fee** on top of the network fee: creating a token, opening a market or pool, starting a reward, trading on an order book. These are flat amounts set by governance. They keep the network free of throwaway tokens and empty markets, and they feed the community pool and the burner.
+A few actions carry a fixed **feature fee** on top of the network fee: creating a token, opening a market or pool, starting a reward, creating a DAO, trading on an order book. These are flat amounts set by governance. They keep the network free of throwaway tokens, empty markets and spam, and they feed the community pool and the burner.
 
 ## Where the fees go
 
@@ -48,14 +48,17 @@ A few actions carry a fixed **feature fee** on top of the network fee: creating 
 | Order-book trading fees (maker and taker)                     | The **burner**: burned on the next scheduled burn      |
 | Creating a token, a market or a pool                          | The **community pool**                                 |
 | Starting or adding to rewards                                 | The **community pool**                                 |
+| Creating a DAO                                                | The **burner** at the time of writing (governance can send it to the community pool) |
+| A DAO's proposal costs, and deposits it keeps                 | The **burner** or the DAO's own treasury, as each DAO chose |
+| A token's transfer fee and gas surcharge                      | That token's **community pool**, or the **burner** if it has none |
 | CoinTrunk: paid articles, and a share of every tip            | The **community pool**                                 |
-| A liquidity pool's swap fee                                   | Split as the pool's creator chose: providers, burner, treasury |
+| A liquidity pool's swap fee                                   | Split as set for the pool: providers, burner, treasury |
 
-The **community pool** is the network's shared treasury. It's spent only through governance proposals that BZE stakers vote on, typically to fund development and growth. The **burner** destroys the BZE it collects, so fees from everyday trading steadily shrink the supply.
+The **community pool** is the network's shared treasury. It's spent only through governance proposals that BZE stakers vote on, typically to fund development and growth. The **burner** destroys what it collects: fees sent to burning go straight to it, BZE and tokens made with Token Factory are burned on the next scheduled burn, and coins bridged in from other chains are locked away for good instead. So fees from everyday trading steadily shrink the supply.
 
 ## Paying in your own token
 
-Feature fees are set in BZE, but you don't need BZE to pay them. If you've picked another **preferred fee token** in [Fees & Settings](../../using-the-apps/fees-and-settings.md), the network works out how much of your token covers the fee, swaps it to BZE through that token's pool, and sends the BZE where it belongs. You only need enough of your token. If the swap isn't possible, for example when the pool has become too small, the fee is taken in BZE instead. CoinTrunk's paid-article fee is the one exception: it's always paid in BZE.
+Feature fees are set in BZE, but you don't need BZE to pay them. If you've picked another **preferred fee token** in [Fees & Settings](../../using-the-apps/fees-and-settings.md), the network works out how much of your token covers the fee, swaps it to BZE through that token's pool, and sends the BZE where it belongs. You only need enough of your token. A token's admin can add a small **transfer fee** of up to 5% on feature fees paid in that token; the apps include it in the fee they show you before you sign. If the swap isn't possible, for example when the pool has become too small, the fee is taken in BZE instead. CoinTrunk's paid-article fee is the one exception: it's always paid in BZE.
 
 {% content-ref url="../features/fee-token.md" %}
 [fee-token.md](../features/fee-token.md)
@@ -77,6 +80,10 @@ Feature fees are set in BZE, but you don't need BZE to pay them. If you've picke
 
 {% content-ref url="rewards.md" %}
 [rewards.md](rewards.md)
+{% endcontent-ref %}
+
+{% content-ref url="dao.md" %}
+[dao.md](dao.md)
 {% endcontent-ref %}
 
 {% content-ref url="burner.md" %}

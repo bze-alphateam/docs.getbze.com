@@ -22,7 +22,7 @@ Values are shown **at the time of writing**. Governance can change them, so chec
 
 ## Fees for starting and funding rewards
 
-Every fee below is a flat amount paid **on top of** the prizes you fund, and it goes to the **community pool**. You can pay it in your preferred fee token instead of BZE. The fees keep rewards meaningful: each one is work the network carries out every day for as long as it runs.
+Every fee below is a flat amount paid **on top of** the prizes you fund, and it goes to the **community pool**. You can pay it in your preferred fee token instead of BZE: you only need enough of that token, not BZE. The fees keep rewards meaningful: each one is work the network carries out every day for as long as it runs.
 
 | Action                                                                      | Fee at the time of writing |
 | --------------------------------------------------------------------------- | -------------------------- |
@@ -36,7 +36,7 @@ A few things to know:
 
 * **Extending is free.** Adding days to a simple reward, or extending a running daily prize at the same daily amount, has no feature fee, only the network fee.
 * **The new prize fee is paid once per prize token.** Once a token is a prize in a compounded reward, adding more of it later, by you or anyone, doesn't pay it again. If your daily prize uses a new prize token, you pay both the daily prize fee and the new prize fee in the same step.
-* **Trading rewards** need a governance vote to start, and aren't offered in the apps yet.
+* **Trading rewards** need a governance vote to start, and aren't offered in the apps yet. Once approved, a trading reward's countdown starts with the **first trade** on its market, not with the vote, and any prize places nobody earned are **burned**.
 
 ## Compounded reward settings
 
