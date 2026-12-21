@@ -31,7 +31,7 @@ You can also burn from a coin's own page, where the coin is already picked for y
 
 ## When the burn actually happens
 
-Burning isn't instant. When you burn coins, they go into **the pot** and wait there until the next **scheduled burn**. The network runs that burn automatically every few weeks (how often is set by the network, currently every 4 weeks), and everything in the pot is destroyed together.
+Burning isn't instant. When you burn coins, they go into **the pot** and wait there until the next **scheduled burn**. The network runs that burn automatically every few weeks (how often is set by the network, currently every 4 weeks), and everything in the pot goes together: burned, or locked forever for coins that can't be burned (see below).
 
 The home page shows what is waiting and when it goes:
 
@@ -55,7 +55,7 @@ Nothing is lost during a pause. You can still send coins to the pot, and once bu
 This part surprises people, so here it is plainly. Depending on the kind of coin, the pot does one of two things:
 
 * **BZE and community tokens made with Token Factory are burned.** They're destroyed, as they are, on the next scheduled burn.
-* **Every other coin is locked forever, not burned.** That covers liquidity pool (LP) tokens and bridged (IBC) tokens. An LP token is a receipt for a share of a trading pool, and a bridged token came from another blockchain, so BeeZee can't destroy either of them. Instead, they're **locked forever** in an address nobody can ever move them from. The effect is the same: those coins are out of circulation for good.
+* **Every other coin is locked forever, not burned.** That covers liquidity pool (LP) tokens and bridged (IBC) tokens. An LP token is a receipt for a share of a trading pool, and a bridged token came from another blockchain, so BeeZee can't destroy either of them. Instead, they're **locked forever**: nobody can take them back. The effect is the same: those coins are out of circulation for good.
 
 A bridged coin is never sold for BZE. If it has a liquidity pool with BZE, small parts of the locked coins can be added to that pool as liquidity, which stays locked too. How much and how often is capped by network settings: see [Burner Parameters](../../overview/parameters/burner.md).
 
@@ -79,7 +79,7 @@ Click any coin in these lists to open its page.
 
 ## Where do burned coins come from?
 
-Not all burning is manual. Part of the fees collected across the whole BeeZee ecosystem is routed to the pot automatically, and the scheduled burn destroys it along with everything else. So supply keeps gently shrinking in the background, even when nobody is burning coins by hand. Your own burns simply add to that steady drip, and so do [burning raffles](burning-raffles.md), whose leftover pots are burned when they end.
+Not all burning is manual. Part of the fees collected across the whole BeeZee ecosystem is routed to the pot automatically, and the scheduled burn burns or locks it along with everything else. So supply keeps gently shrinking in the background, even when nobody is burning coins by hand. Your own burns simply add to that steady drip, and so do [burning raffles](burning-raffles.md), whose leftover pots are burned when they end.
 
 How often the scheduled burn runs is a network setting: see [Burner Parameters](../../overview/parameters/burner.md).
 

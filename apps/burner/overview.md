@@ -16,7 +16,7 @@ layout:
 
 The Burner app, themed as **The Burning Pot**, is where BeeZee permanently removes coins from circulation, out in the open for anyone to see.
 
-Coins reach the pot in two ways: part of the fees collected across the ecosystem is sent there automatically, and anyone can toss in coins they hold. Every few weeks the network burns everything in the pot on its own, with no vote or button press needed. How often is set by the network, currently every 4 weeks, and the app always shows a countdown to the next burn. If the guardian ever pauses burning in an emergency, the countdown makes way for a notice until it resumes, and nothing in the pot is lost (see [When burning is paused](burning-tokens.md#when-burning-is-paused)).
+Coins reach the pot in two ways: part of the fees collected across the ecosystem is sent there automatically, and anyone can toss in coins they hold. Every few weeks the network burns everything in the pot on its own (coins it can't burn, such as bridged ones, are locked forever instead), with no vote or button press needed. How often is set by the network, currently every 4 weeks, and the app always shows a countdown to the next burn. If the guardian ever pauses burning in an emergency, the countdown makes way for a notice until it resumes, and nothing in the pot is lost (see [When burning is paused](burning-tokens.md#when-burning-is-paused)).
 
 The app has three places to explore, all in the top menu:
 

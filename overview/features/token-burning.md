@@ -16,7 +16,7 @@ layout:
 
 BeeZee lets anyone permanently remove coins from circulation, and keeps doing it on its own in the background.
 
-* **Automatic, regular burns.** Part of the fees collected across the ecosystem is sent to a shared burning pot. Every few weeks the network burns everything in the pot automatically, with nobody needing to vote or press a button. How often is set by the network, currently every 4 weeks. In an emergency the [guardian](guardian.md) can pause the automatic burn; the coins simply wait in the pot until it resumes.
+* **Automatic, regular burns.** Part of the fees collected across the ecosystem is sent to a shared burning pot. Every few weeks the network burns everything in the pot automatically (or locks it forever, for coins it can't burn), with nobody needing to vote or press a button. How often is set by the network, currently every 4 weeks. In an emergency the [guardian](guardian.md) can pause the automatic burn; the coins simply wait in the pot until it resumes.
 * **Burn what you hold.** Anyone can add coins to the pot. BZE and community tokens are burned. Coins BeeZee can't destroy, such as liquidity pool tokens and tokens bridged in from other blockchains, are locked forever instead, which takes them out of circulation just the same.
 * **Everything in the open.** Every burn is recorded on the network, and the Burner app shows the countdown to the next burn, the total burned and each coin's own burn history.
 * **Burning raffles.** Contribute to a coin's raffle for a chance to win a share of its pot; whatever is left in the pot when the raffle ends is burned.
