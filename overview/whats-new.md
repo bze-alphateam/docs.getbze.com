@@ -54,7 +54,7 @@ Orders no longer wait to be matched at the next block. Your order is matched ins
 
 ## Your token, your fee rules
 
-* **Turn off minting for good, and keep your admin.** You can promise your holders the supply will never grow while you keep looking after your token's page, brand kit and fees. Renouncing admin still exists, but it freezes everything else too.
+* **Turn off minting for good, and keep your admin.** You can promise your holders the supply will never grow while you keep looking after your token's page, brand kit and fees. You can still renounce admin instead, but then you can no longer change anything else on the token either.
 * **Fee settings of your own.** A token created on BeeZee can have a **community pool**, a **transfer fee** on top of app fees paid in the token, and a **network fee surcharge** (called **Gas surcharge** in Token Factory) when the network fee is paid in it. Both fees go to the community pool, or are burned when there is none. Plain sends between wallets are never charged.
 * **Nobody is caught by surprise.** The fee token picker and the token's page in the Communities app show these extras before anyone pays with the token.
 
@@ -90,7 +90,7 @@ Orders no longer wait to be matched at the next block. Your order is matched ins
 
 ## Burning bridged coins
 
-Coins bridged in from other chains are now **locked forever** on the next scheduled burn instead of being swapped to BZE, just like liquidity pool tokens. They're out of circulation for good all the same. BZE and Token Factory tokens are still burned as they are, and the Burner's form says **Lock** for coins that get locked.
+Coins bridged in from other chains are now **locked** instead of being swapped to BZE, just like liquidity pool tokens. They're out of circulation for good all the same; [Burning Tokens](../apps/burner/burning-tokens.md#not-every-coin-burns-the-same-way) has the detail. BZE and Token Factory tokens are still burned as they are, and the Burner's form says **Lock** for coins that get locked.
 
 {% content-ref url="../apps/burner/burning-tokens.md" %}
 [burning-tokens.md](../apps/burner/burning-tokens.md)
