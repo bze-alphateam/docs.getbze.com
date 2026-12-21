@@ -25,9 +25,9 @@
     * [DEX](overview/parameters/dex.md)
     * [Token Factory](overview/parameters/token-factory.md)
     * [Rewards](overview/parameters/rewards.md)
+    * [DAO](overview/parameters/dao.md)
     * [Burner](overview/parameters/burner.md)
     * [CoinTrunk](overview/parameters/cointrunk.md)
-    * [DAO](overview/parameters/dao.md)
 
 ## Using the Apps
 

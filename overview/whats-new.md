@@ -21,7 +21,7 @@ The December 2026 network upgrade (version 8.3) brings **DAOs** to BeeZee: group
 A **DAO** is a group that owns money together and decides by vote. Every DAO has its own **treasury**, and when a vote passes, the network carries out the decision by itself: it pays from the treasury, changes the DAO's rules or members, or acts for a token the DAO runs. Nobody has to be trusted with the group's money.
 
 * **Two kinds.** A DAO is voted by **a member list**, one vote each, or by **stakers**, where your vote weighs as much as your stake in the rewards the DAO picked.
-* **The new DAO app.** [BeeZee DAO](https://dao.getbze.com) lists every DAO, with a page for each: who controls it, who votes, its rules, its treasury and its proposals. Connect a wallet to see the DAOs you're in, vote and make proposals.
+* **The new DAO app.** [BeeZee DAO](https://dao.getbze.com) lists every DAO, with a page for each: who controls it, who votes, its rules, its treasury and its proposals. Connect a wallet to see the DAOs you're in, vote and make proposals. The BZE Explorer has a new [DAOs page](../apps/explorer/daos.md) too.
 * **Creating one.** New DAOs are created in Token Factory, for a one-time fee; a SubDAO of a DAO you run is created in the DAO app.
 * **A DAO for your token.** Any token's page in Token Factory offers **Create a DAO for** that token, voted by its stakers, and a token's admin can hand the token to a DAO so that changes to it need the DAO's say.
 
@@ -43,10 +43,10 @@ A **DAO** is a group that owns money together and decides by vote. Every DAO has
 
 ## Orders fill the moment you send them
 
-There's no queue on the order book any more. Your order is matched inside the very transaction that sends it, so by the time the DEX confirms it, the trades are done and an **Order result** message tells you exactly what happened.
+Orders no longer wait to be matched at the next block. Your order is matched inside the very transaction that sends it, so by the time the DEX confirms it, the trades are done and an **Order result** message tells you exactly what happened.
 
 * **One order per price.** A new order at a price where you already have one is added to it, and the combined order moves to the back of the line at that price.
-* **Orders from before the upgrade.** Any orders still waiting in the old queue when the upgrade ran were returned to their owners.
+* **Orders from before the upgrade.** Any orders still waiting to be matched when the upgrade ran were returned to their owners.
 
 {% content-ref url="../apps/dex/order-book-markets.md" %}
 [order-book-markets.md](../apps/dex/order-book-markets.md)
@@ -74,7 +74,7 @@ There's no queue on the order book any more. Your order is matched inside the ve
 
 * **Daily transfer limits.** BZE can cross each route to another chain only up to a daily limit, in each direction, far above everyday use. The Deposit and Withdraw forms show how much more fits today, and a withdrawal over the limit is stopped by the form before you sign. Other tokens have no limit at the time of writing; governance can add one.
 * **The guardian.** One address chosen by governance can pull a few emergency brakes straight away, for example halting trading in a token, closing a route to another chain or pausing the automatic burn. It can only **stop** things: switching them back on takes a governance vote, and it can never touch anyone's coins.
-* **See it in the apps and the explorer.** The forms check for these brakes before you sign, and the BZE Explorer has new **Guardian** and **Cross-chain** pages that show what's switched off, which routes are open and how much room each limit has left.
+* **See it in the apps and the explorer.** The forms check for these brakes before you sign, and the BZE Explorer has new [Guardian](../apps/explorer/guardian.md) and [Cross-chain](../apps/explorer/cross-chain.md) pages that show what's switched off, which routes are open and how much room each limit has left.
 
 {% content-ref url="../using-the-apps/transfer-limits.md" %}
 [transfer-limits.md](../using-the-apps/transfer-limits.md)

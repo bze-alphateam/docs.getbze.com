@@ -37,7 +37,7 @@ New to BeeZee? Three steps get you going:
 
 ## Our apps
 
-<table data-view="cards"><thead><tr><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><strong>DEX</strong></td><td>Swap tokens in one click, trade on order-book markets, provide liquidity and earn.</td><td><a href="apps/dex/README.md">README.md</a></td></tr><tr><td><strong>Staking</strong></td><td>Stake your BZE with a validator, help secure the network and earn rewards.</td><td><a href="apps/staking/README.md">README.md</a></td></tr><tr><td><strong>Burner</strong></td><td>Burn coins for good, follow every burn and join burning raffles.</td><td><a href="apps/burner/README.md">README.md</a></td></tr><tr><td><strong>Token Factory</strong></td><td>Create your own token in minutes and grow it into a community. No coding.</td><td><a href="apps/token-factory/README.md">README.md</a></td></tr><tr><td><strong>Communities</strong></td><td>Discover community tokens. Each one gets a page that works as the project's own website.</td><td><a href="apps/communities/README.md">README.md</a></td></tr></tbody></table>
+<table data-view="cards"><thead><tr><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><strong>DEX</strong></td><td>Swap tokens in one click, trade on order-book markets, provide liquidity and earn.</td><td><a href="apps/dex/README.md">README.md</a></td></tr><tr><td><strong>Staking</strong></td><td>Stake your BZE with a validator, help secure the network and earn rewards.</td><td><a href="apps/staking/README.md">README.md</a></td></tr><tr><td><strong>Burner</strong></td><td>Burn coins for good, follow every burn and join burning raffles.</td><td><a href="apps/burner/README.md">README.md</a></td></tr><tr><td><strong>Token Factory</strong></td><td>Create your own token in minutes and grow it into a community. No coding.</td><td><a href="apps/token-factory/README.md">README.md</a></td></tr><tr><td><strong>Communities</strong></td><td>Discover community tokens. Each one gets a page that works as the project's own website.</td><td><a href="apps/communities/README.md">README.md</a></td></tr><tr><td><strong>BeeZee DAO</strong></td><td>Follow the DAOs on BeeZee, vote and make proposals in the ones you belong to.</td><td><a href="apps/dao/README.md">README.md</a></td></tr></tbody></table>
 
 ## Find what you need
 
@@ -52,6 +52,8 @@ New to BeeZee? Three steps get you going:
 | Reward my token's holders                  | [Growing Your Community](apps/token-factory/growing-your-community.md)         |
 | Pay fees in a token other than BZE         | [Fees & Settings](using-the-apps/fees-and-settings.md)                         |
 | Bring tokens in from another chain         | [Deposits & Withdrawals](using-the-apps/deposits-and-withdrawals.md)           |
+| Join a DAO or vote in one                  | [Finding and Joining DAOs](apps/dao/finding-daos.md)                           |
+| Start a DAO for my club or my token        | [Creating a DAO](apps/dao/creating-a-dao.md)                                   |
 | Burn some coins                            | [Burning Tokens](apps/burner/burning-tokens.md)                                |
 | Check a token before I buy it              | [Assets Directory](apps/dex/assets.md)                                         |
 
