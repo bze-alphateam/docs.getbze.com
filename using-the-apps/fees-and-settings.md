@@ -42,20 +42,23 @@ This is one of BeeZee's signature ideas: with a pool behind it, almost any token
 
 ### Some tokens cost a little more
 
-A token created on BeeZee can ask a little extra when you pay fees with it. Its creator decides how much, and the money supports that token's community:
+A token created on BeeZee can ask a little extra when you pay fees with it. Whoever controls the token decides how much, and the money supports that token's community:
 
-* a **network fee surcharge** — the network fee costs a bit more when this token pays it, and
+* a **network fee surcharge** — the network fee costs a bit more when this token pays it (the Token Factory app calls this the **Gas surcharge**), and
 * a **transfer fee** — a small extra on top of the app fees you pay in this token, like the fee for creating a token or placing an order. Simply sending the token to someone is never charged.
 
 The extra goes to the token's community pool, or is burned when the token has none.
 
-You always see this before you choose. In the **Preferred Fee Token** list, a short note sits next to each token that charges extra, for example *network fee +50% · app fees +1%*. Pick the token and a line under the list spells it out, such as *Paying fees in $PAGE costs 50% more network fee, which goes to the $PAGE community.* Tokens with no note charge nothing extra. Later, whenever an app shows you a fee estimate in that token, it adds a note like *includes +50% $PAGE surcharge*.
+You always see this before you choose. In the **Preferred Fee Token** list, a short note sits next to each token that charges extra, for example *network fee +50% · app fees +1%*. Pick the token and a line under the list spells it out, such as *Paying fees in PAGE costs 50% more network fee, which goes to the PAGE community.* (or *…which is burned.* when the token has no community pool). Tokens with no note charge nothing extra.
+
+When an app shows you an app fee in that token, the line also carries a note like *includes +50% PAGE surcharge*. That is a reminder that the token's surcharge applies to the transaction: the surcharge is only ever added to the network fee, never to the app fee itself. Click the fee to see the network fee the transaction pays alongside it.
 
 ### When BZE pays instead
 
-Your fee token pays whenever it can. An app fee is taken in BZE instead when:
+Your fee token pays whenever it can. When it can't, the app fee is taken in BZE instead. For example, when:
 
-* your balance of the token doesn't cover the fee plus the token's transfer fee on top — click the fee in the app to see exactly how it will be charged, or
+* your balance of the token doesn't cover the fee plus the token's transfer fee on top — click the fee in the app to see exactly how it will be charged,
+* the token's pool with BZE is too small, or trading in the token is halted, or
 * the price in the token's pool with BZE has just jumped sharply — for a short while, fees such as creating a token, a market or a DAO are taken in BZE until the price settles. How big a jump counts is a network setting: see the [DEX Parameters](../overview/parameters/dex.md) page.
 
 To learn more about how this works across the whole network:
