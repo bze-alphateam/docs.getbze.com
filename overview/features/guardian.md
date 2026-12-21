@@ -19,7 +19,7 @@ Most decisions on BeeZee are made by **governance**: someone puts forward a prop
 The **guardian** covers that gap. It is one address that can pull a few emergency brakes straight away, without waiting for a vote. It can only **stop** things. Switching them back on is left to a governance vote (or, after a full chain halt, to the validators).
 
 {% hint style="info" %}
-On the [BZE Explorer](https://explorer.getbze.com/emergency) the guardian is called the **Emergency key**. Both names mean the same address.
+The [BZE Explorer](https://explorer.getbze.com/guardian) has a **Guardian** page of its own. On its Parameters page the same address is listed as the **Emergency key holder**.
 {% endhint %}
 
 ## Who the guardian is
@@ -33,7 +33,7 @@ The guardian is a single address, chosen by **governance**. It can be:
 Governance can replace the guardian, or remove it so that only a vote can pull the brakes, at any time, with a proposal like any other. The guardian can't change itself or appoint someone else.
 
 {% hint style="info" %}
-The guardian is a network setting that governance can change. To see who holds it right now, check the **Emergency status** page of a block explorer such as the [BZE Explorer](https://explorer.getbze.com/emergency).
+The guardian is a network setting that governance can change. To see who holds it right now, check the **Guardian** page of a block explorer such as the [BZE Explorer](https://explorer.getbze.com/guardian).
 {% endhint %}
 
 ## What the guardian can do
@@ -50,6 +50,19 @@ Every action below can also be taken by a governance vote. Each one applies to *
 
 {% hint style="warning" %}
 Some of these brakes can stop you from moving coins for a while, for example closing a route stops withdrawals to that chain, and switching off sending stops transfers. They never take anything from you: when governance lifts them, your coins are exactly where you left them.
+{% endhint %}
+
+## What you'll see in the apps
+
+The apps check for these brakes before you sign anything, so you find out on the form itself instead of from a failed transaction:
+
+* **A switched-off action.** The form shows a **"This action is paused on BeeZee for now."** notice and its button is disabled. If the action gets paused while the form is already open, sending it ends with the same message.
+* **A closed route or a blocked token.** In the **Deposit** form, a small **stopped** tag marks each closed route, and any token that is blocked or whose routes are all closed. In the **Withdraw** form, the tag marks each destination whose route is closed. When the route or token you picked is stopped, you see **"Transfers on this route are stopped for now."** or **"Transfers of this token to and from other chains are stopped for now."**, and the form can't be sent. A transfer limit lowered to nothing reads **"Transfers out on this route are stopped for now."** or **"Deposits on this route are stopped for now."** (see [Transfer limits](../../using-the-apps/transfer-limits.md)).
+* **Halted trading.** The DEX marks the token with a red **Trading halted** badge (see [Halted tokens](usdc-and-retired-tokens.md#halted-tokens)).
+* **Paused burning.** On the Burner, the countdown to the next burn is replaced by **"Burning is paused for now"**: coins wait in the burner and are burned right after it resumes, and raffles keep running.
+
+{% hint style="success" %}
+**For example.** A gaming guild's **$GUILD** token comes to BeeZee from another chain, and that chain runs into trouble. The guardian closes the route straight away. For the guild's members, $GUILD is tagged **stopped** in the Deposit form and its route in the Withdraw form, but it keeps working inside BeeZee: they can still trade it and send it to each other. Once the other chain is fixed, someone puts forward a proposal to reopen the route, stakers vote it through, and transfers work again.
 {% endhint %}
 
 ## What the guardian can never do
@@ -78,7 +91,7 @@ A chain halt can't be called off once it is sent, not even by the guardian. That
 
 ## Where to check
 
-The **Emergency status** page of the [BZE Explorer](https://explorer.getbze.com/emergency) shows who the guardian is, every brake that is in force right now, what it means for you, and the history of every brake pulled and lifted. Tokens with halted trading are also listed under **Halted denoms** on the explorer's [Parameters page](../../apps/explorer/parameters.md#halted-denoms).
+The **Guardian** page of the [BZE Explorer](https://explorer.getbze.com/guardian) shows who the guardian is, every brake that is in force right now, what it means for you, and the history of every brake pulled and lifted. Tokens with halted trading are also listed under **Halted denoms** on the explorer's [Parameters page](../../apps/explorer/parameters.md#halted-denoms).
 
 {% content-ref url="usdc-and-retired-tokens.md" %}
 [usdc-and-retired-tokens.md](usdc-and-retired-tokens.md)
