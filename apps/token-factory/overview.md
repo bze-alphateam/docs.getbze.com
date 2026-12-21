@@ -38,7 +38,7 @@ The home page asks **What are you building today?** and offers six starting poin
 | **Create a DEX market** | Let people swap a pair instantly, or trade it with limit orders. |
 | **Create staking rewards** | Reward people who hold a token or LP shares: any token, not only yours. |
 | **Grow a community** | Airdrop tokens to wallets, stakers or liquidity providers, or run a raffle. |
-| **Create a DAO** | Coming soon. |
+| **Create a DAO** | Let a group or a token's stakers decide together: proposals, votes and a treasury. |
 | **Create a trading contest** | Coming soon. |
 
 A starting point with options first opens a short **Choose** screen that compares them side by side, then takes you into the steps:
@@ -47,8 +47,10 @@ A starting point with options first opens a short **Choose** screen that compare
 * **Create staking rewards** → **Compounded reward** (marked **Recommended**) or **Simple reward**. See [Growing Your Community](growing-your-community.md).
 * **Grow a community** → **Airdrop tokens** or **Burning raffle**. See [Growing Your Community](growing-your-community.md).
 
+**Create a DAO** has no Choose screen: its steps start by asking **Who votes in your DAO?**, **Stakers** or **A member list**. For a DAO voted by your token's stakers, see [A DAO for Your Token](dao-for-your-token.md); DAOs are then run in the [BeeZee DAO](../dao/README.md) app.
+
 {% hint style="info" %}
-**DAO and trading contests aren't available yet.** Their tiles are shown dashed and marked **Coming soon**; they open nothing until they ship.
+**Trading contests aren't available yet.** Their tile is shown dashed and marked **Coming soon**; it opens nothing until they ship.
 {% endhint %}
 
 ## Work on something that exists

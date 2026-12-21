@@ -49,7 +49,7 @@ Once you confirm in your wallet, the DAO is created and you get a link to it in 
 The token's admin can make a DAO the new admin, so that the token is changed only through the DAO. On the token's page, open **Permissions** and choose **Transfer admin**.
 
 1. **New admin address.** Search the DAO by name or paste its address. When the address belongs to a DAO, the dialog shows the DAO's name and number, how it votes (for example **Voted by the stakers of GUILD**) and who controls it: **Controlled by its voters**, or the admin that can act without the DAO's vote. If you haven't created the DAO yet, the hint under the field links to **Create a DAO for TICKER**.
-2. **Review.** You see the new admin, that **they get** admin and **you lose** it, the DAO's details again and what this means: **From now on, changes to TICKER need this DAO: a proposal its voters pass**, or, when the DAO has an admin, that admin too.
+2. **Review.** You see the new admin, that they get admin and you lose it, the DAO's details again and what this means: **From now on, changes to TICKER need this DAO: a proposal its voters pass**, or, when the DAO has an admin, that admin too.
 
 Select **Transfer admin** and confirm in your wallet. It costs only the network fee.
 
@@ -61,9 +61,9 @@ You can also make a DAO the admin from the start: in [Creating a Token](creating
 
 ## A token run by a DAO
 
-Once a DAO is the admin, the token's **Permissions** section reads **Admin: DAO** followed by the DAO's name and number, with how it votes and an **Open the DAO** link. Token Factory then shows no admin actions to anyone: changes to the token happen through the DAO, as a proposal its voters pass, or by the DAO's admin if it has one.
+Once a DAO is the admin, the token's **Permissions** section names it, for example **Admin: DAO Honey Guild (#7)**, with how it votes and an **Open the DAO** link. Token Factory then shows no admin actions to anyone: changes to the token happen through the DAO, as a proposal its voters pass, or by the DAO's admin if it has one.
 
-In the [BeeZee DAO](../dao/README.md) app there's no ready-made form for token changes: such a proposal uses the advanced **Custom message** action. Once it's made, the proposal's page says in plain words what it will do, for example mint more or set a new admin.
+In the [BeeZee DAO](../dao/README.md) app there's no ready-made form for token changes: such a proposal uses the **Custom message (advanced)** action. Once it's made, the proposal's page says in plain words what it will do, for example mint more or set a new admin.
 
 What the DAO can change is what any admin can: it can mint (while minting is on), edit the name and description, set the brand kit and the fee settings, and transfer admin again. A DAO is bound by the same rules as anyone else: if minting was [turned off for good](managing-your-token.md#turn-off-minting-for-good), not even a DAO can mint again.
 
