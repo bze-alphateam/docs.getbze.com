@@ -44,7 +44,7 @@ The home page shows what is waiting and when it goes:
 
 In an emergency, BeeZee's guardian can pause the automatic burn. The countdown is then replaced by a notice, **Burning is paused for now**: coins wait in the burner and are burned right after it resumes, and raffles keep running. On a coin's page, the **Next burning** card shows **Paused** instead of a date.
 
-Nothing is lost during a pause. You can still send coins to the pot, and on the first scheduled burn after the pause ends, everything waiting is burned or locked together, including what arrived in the meantime. Only a governance vote can resume the burn. See [The Guardian](../../overview/features/guardian.md).
+Nothing is lost during a pause. You can still send coins to the pot, and once burning resumes, everything waiting is burned or locked as usual, including what arrived in the meantime. Only a governance vote can resume the burn. See [The Guardian](../../overview/features/guardian.md).
 
 {% hint style="info" %}
 **If the burn form itself is paused,** it shows **This action is paused on BeeZee for now.** and the burn button stays disabled until the action is switched back on.
