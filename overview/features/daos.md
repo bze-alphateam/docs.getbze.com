@@ -75,7 +75,7 @@ A stakers DAO's expedited proposal can only settle early **24 hours** after it o
 A DAO is run in one of two ways:
 
 * **By its voters.** It has **no admin**: every change, every payment, goes through a proposal and a vote.
-* **By an admin.** A person, or another DAO, can act for the DAO at once, without a vote. An admin can do **almost anything** the DAO can, including **spending its treasury** and changing its rules and members. The one thing it can't do as the DAO is let another account act for the DAO or pay that account's fees: only a proposal the voters pass can do that. The voters can't remove an admin.
+* **By an admin.** A person, or another DAO, can act for the DAO at once, without a vote. An admin can do **almost anything** the DAO can, including **spending its treasury** and changing its rules and members. What it can't do as the DAO is give another account permission to act for the DAO, pay another account's fees, or use a permission another account gave the DAO: only a proposal the voters pass can do those. The voters can't remove an admin.
 
 An admin hands the DAO over in two steps: it **nominates** a new admin, and the nominee **accepts**. An admin can also hand the DAO **to its voters** for good; from then on, it has no admin. A DAO that is run by another DAO is called its **SubDAO**.
 
