@@ -77,7 +77,7 @@ The Done screen confirms your token is live, shows its token ID, and links to it
 Do them now or later: each one is also on your token's page.
 
 {% hint style="danger" %}
-**Renouncing admin is permanent, and it's never a launch step.** Some projects later give up admin so nobody can ever mint more. That lives on the token's page under **Permissions**, behind its own review, and nothing in the app suggests it as a next step. Only do it once you are certain: nobody, you included, can ever mint or edit the token again. See [Managing Your Token](managing-your-token.md#renounce-admin).
+**Renouncing admin is permanent, and it's never a launch step.** Some projects later give up admin so nobody can ever mint more. That lives on the token's page under **Permissions**, behind its own review, and nothing in the app suggests it as a next step. Only do it once you are certain: you can never undo it or edit the token again, and nobody can ever mint more. See [Managing Your Token](managing-your-token.md#renounce-admin).
 {% endhint %}
 
 {% hint style="info" %}

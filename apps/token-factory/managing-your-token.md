@@ -57,7 +57,7 @@ When you're done minting, you can promise your holders that the supply will neve
 To confirm, type the token's ticker exactly and select **Turn off minting**. **Keep minting on** closes the dialog without changing anything. It costs only the network fee. From then on everyone sees **Fixed supply** on the token's page.
 
 {% hint style="success" %}
-**The gentler way to a fixed supply.** Renouncing admin also fixes the supply, but it freezes everything else too. If you want holders to know no more tokens can ever be made, and still want to update your logo, description, brand kit or fees later, turn off minting instead.
+**The gentler way to a fixed supply.** Renouncing admin also fixes the supply, but you can no longer change anything else either. If you want holders to know no more tokens can ever be made, and still want to update your logo, description, brand kit or fees later, turn off minting instead.
 {% endhint %}
 
 {% hint style="danger" %}
@@ -121,11 +121,13 @@ Give admin rights to another address, for example a team multisig, a DAO or anot
 
 ### Renounce admin
 
-**Renounce admin** gives up admin for good: nobody, you included, can ever mint or edit the token again, and everyone sees **Fixed supply**. Renouncing also turns minting off for good. Select **Renounce…** and a review dialog shows:
+**Renounce admin** gives up admin for good and turns minting off for good: you can never undo it or edit the token again, nobody can ever mint more, and everyone sees **Fixed supply**. Select **Renounce…** and a review dialog shows:
 
 * **Gone forever**: minting more (renouncing turns minting off for good), editing the name, logo and description, editing the brand kit, transferring admin, and changing the fee settings.
 * **Stays the same**: everyone keeps their tokens; pools, markets and rewards keep running; anyone can still burn the tokens they hold on Burner; the fee settings stay as they are.
 * **Supply, fixed from now on**, and a check of your setup: whether the description is filled in and the brand kit is set, because once you renounce they stay as they are.
+
+Minting is gone for everyone, forever: nothing can turn it back on. The rest is gone for you; only an admin appointed by a vote of BZE stakers could ever change it again (see below).
 
 To confirm, type the token's ticker exactly and select **Renounce admin**, or **Keep admin** to back out.
 
@@ -134,7 +136,7 @@ To confirm, type the token's ticker exactly and select **Renounce admin**, or **
 {% endhint %}
 
 {% hint style="danger" %}
-**Renouncing admin can never be undone**: not by you, not by BeeZee, not by anyone. A description or brand kit you haven't added by then can never be added. Token Factory never suggests it as a step; only do it when you are sure.
+**Renouncing admin can never be undone**: not by you and not by BeeZee, and minting stays off for everyone, forever. The only thing that can give any Token Factory token a new admin, renounced or not, is a governance vote: BZE stakers can vote on a public proposal to appoint one (see [Voting on Proposals](../staking/governance-voting.md#giving-a-token-a-new-admin)). That admin could edit the name, logo, description, brand kit and fees, but could never mint. It's rare, it's the whole community's decision and it's not a way to get your admin back, so count on everything you haven't set by then, such as a description or brand kit, staying unset. Token Factory never suggests renouncing as a step; only do it when you are sure.
 {% endhint %}
 
 {% hint style="success" %}

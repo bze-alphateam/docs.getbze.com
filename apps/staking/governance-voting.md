@@ -76,6 +76,10 @@ Shown as a **Parameter change** of the guardian, with the new address in the tab
 
 Shown under **Chain change** as **Change the fees of … pools**, with one line per pool: its new fee and how that fee is split between **LP Rewards**, **Protocol** and **Buyback & Burn**. A pool's fee is always between 0.1% and 5%. Voting **Yes** applies the new fees and split to those existing pools. See [Liquidity Pools](../dex/liquidity-pools.md).
 
+### Giving a token a new admin
+
+Shown under **Chain change** as **Give control of … to …**, with the token and the new address. Voting **Yes** makes that address the admin of that Token Factory token, even one whose admin was renounced: it can then edit the token's name, logo, description, brand kit and fees, and transfer or renounce admin. If minting was turned off for good, for example because the admin renounced, it stays off: the new admin can never mint. Only a vote can do this, so these proposals are rare. See [Managing Your Token](../token-factory/managing-your-token.md#renounce-admin).
+
 {% content-ref url="../../overview/features/guardian.md" %}
 [guardian.md](../../overview/features/guardian.md)
 {% endcontent-ref %}
