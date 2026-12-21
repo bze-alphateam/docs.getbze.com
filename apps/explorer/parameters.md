@@ -28,6 +28,10 @@ The parameters are grouped by topic, each with a sentence saying what it covers:
 * **Validator penalties**: the uptime a validator needs, how long it is jailed for downtime, and the penalties for downtime and for double-signing.
 * **Governance**: the deposit needed to start a vote, the voting period, and the quorum, pass and veto thresholds.
 * **DEX**, **Factory**, **Rewards programs**, **Burner** and **CoinTrunk**: the fees and limits of each BZE app.
+* **DAOs**: the limits every DAO created on BeeZee lives within, such as the fee to create one and the voting periods a DAO may choose. Each DAO sets its own rules inside them.
+* **Emergency**: who can pull the emergency switches, shown as the **Emergency key holder**. It reads **Nobody** when only governance can use them. To see which switches are on right now, follow the link to the [Guardian page](guardian.md).
+
+The **DEX** group also holds the order book's limits, for example **Most fills per order** (how many waiting orders one order can match before the rest is sent back to you) and **Price level crowding** (the extra gas a new trader pays to join a price where many traders already wait). Its **Pool price average**, **Fee price guard** and **Automatic swap price guard** rows show how the network keeps a moving average of every pool's price and how far a pool may move away from it before fees paid in that pool's token are charged in BZE, and the automatic fee swaps and burner moves through it wait. Each LP token's page shows that check live (see [Tokens](tokens.md#a-tokens-page)).
 
 Each row has a friendly name and its value in normal units, for example a fee in BZE rather than in the chain's smallest unit. Open **info** on a row for what it means and the value exactly as the chain stores it. Rarely needed settings are tucked away as **advanced**, and every group can be copied as JSON.
 
@@ -41,7 +45,7 @@ The **Module accounts** list names the accounts that belong to the network itsel
 
 ## Halted denoms
 
-Governance can pause a token on the network, for example when its home network has a problem, and in an emergency so can the network's [guardian](../../overview/features/guardian.md). The **Halted denoms** section lists every paused token. While a token is halted there is no trading, no swaps, no new pools and it can't be used to pay fees. Cancelling your orders, removing liquidity and transfers still work, so you can always get your coins out. Only another proposal lifts the halt, never the guardian. If the list is empty, the page simply says **No denom is halted**.
+Governance can pause a token on the network, for example when its home network has a problem, and in an emergency so can the network's [guardian](../../overview/features/guardian.md). The **Halted denoms** entry, right after **DEX**, lists every paused token. While a token is halted there is no trading, no swaps, no new pools and it can't be used to pay fees. Cancelling your orders, removing liquidity and transfers still work, so you can always get your coins out. Only another proposal lifts the halt, never the guardian. If the list is empty, the page simply says **No denom is halted**.
 
 {% content-ref url="../../using-the-apps/fees-and-settings.md" %}
 [fees-and-settings.md](../../using-the-apps/fees-and-settings.md)
