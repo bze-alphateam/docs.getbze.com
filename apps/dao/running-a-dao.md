@@ -40,12 +40,14 @@ Only the actions that fit the DAO are offered: a member list has no **Change who
 
 How to write, submit, vote on and settle a proposal is the same as for any other proposal.
 
-### Rules and voters never move a vote that's already open
+### Open proposals keep their rules
 
-A proposal is decided by the rules and the voters it started with. When a change of rules or voters passes:
+A change of rules never touches a vote that's already open: proposals already open are decided by the rules they started with, and only proposals submitted afterwards use the new ones. The same goes for a stakers DAO's rewards: open proposals keep counting the rewards they started with.
 
-* **Proposals already open** keep the rules and the voters they started with.
-* **Proposals submitted afterwards** use the new ones.
+Member changes work differently:
+
+* **An added member** votes only on proposals submitted after they're added.
+* **A removed member's** votes on proposals still being voted on drop to zero at once.
 
 ### Changing the members
 
@@ -77,7 +79,7 @@ A **SubDAO** is a DAO that another DAO runs as its admin: a guild's council that
   * **Run actions as a SubDAO**: pay from the SubDAO's treasury, change its rules or members, and anything else the SubDAO can do, without a vote in the SubDAO.
   * **Change the admin of a SubDAO**: nominate a new admin for it, withdraw that nomination, or **hand it to its own voters**, after which the parent no longer runs it.
 
-DAOs can nest like this a few levels deep. The **Who controls it** card on a SubDAO's page shows the whole chain up to whoever decides in the end.
+DAOs can nest like this, but a DAO can run actions through at most 5 levels of DAOs, counting itself. The **Who controls it** card on a SubDAO's page shows the whole chain up to whoever decides in the end.
 
 You can also make a SubDAO when you create a DAO in [Token Factory](creating-a-dao.md#admin-who-can-change-the-dao-without-a-vote), by choosing another DAO as its admin.
 
@@ -130,7 +132,7 @@ This hands the DAO to its voters at once, with no accept step, and you can't tak
 
 **When a DAO is nominated**, its page shows a notice that another DAO nominated it, and its voters accept with a proposal: **Propose accepting** opens one with the **Accept: become the admin of** action filled in. If the nominated DAO has an admin of its own, that admin can accept from its console instead. Until the nominee accepts, the nominating DAO's **Who controls it** card says who is waiting to take over.
 
-A nomination goes **out of date** when the DAO that runs the nominating DAO changes its own admin before the nominee accepts. It can no longer be accepted; the card says **Stale**, and whoever is in charge now has to nominate again.
+A nomination goes **out of date** when a DAO above the nominating DAO (the DAO that runs it, or one further up its chain of control) changes its admin before the nominee accepts. It can no longer be accepted; the card says **Stale**, and whoever is in charge now has to nominate again.
 
 {% hint style="info" %}
 DAO transactions are signed in a way a **Ledger** can't approve yet. To run actions, nominate, accept or hand a DAO over, use a software wallet.
