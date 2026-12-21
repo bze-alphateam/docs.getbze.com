@@ -25,3 +25,11 @@ BeeZee DAO is where groups on BeeZee decide together. Every DAO has its own page
 {% content-ref url="finding-daos.md" %}
 [finding-daos.md](finding-daos.md)
 {% endcontent-ref %}
+
+{% content-ref url="creating-a-dao.md" %}
+[creating-a-dao.md](creating-a-dao.md)
+{% endcontent-ref %}
+
+{% content-ref url="running-a-dao.md" %}
+[running-a-dao.md](running-a-dao.md)
+{% endcontent-ref %}
