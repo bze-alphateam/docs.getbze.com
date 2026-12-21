@@ -70,6 +70,7 @@ Every flow in Token Factory follows the same four beats: **Pick**, **Fill in**, 
 * **One step at a time.** The current step is one open card, headed "Step 2 of 4" and its name. Steps you finished shrink to a one-line summary with an **Edit** button, and the steps still to come are greyed out. Scrolling only scrolls: it never moves you to another step.
 * **No wallet needed to fill in.** You can explore every flow before connecting.
 * **You will pay.** Next to the steps (below them on a phone), a panel lists each cost, the network fee and the **Total**, and whether your balance covers it. Each cost has a small info tip explaining it.
+* **Paying in your own token.** If you pay fees in another token (see [Fees & Settings](../../using-the-apps/fees-and-settings.md)), the panel shows each app fee converted to that token, for example **≈ 101 PAGE**. When that token has a [transfer fee](managing-your-token.md#fees-and-community-pool), it is already included in the amount. If you don't hold enough, the panel says so, for example **Not enough PAGE · paid in BZE**, and the fee is taken in BZE instead.
 * **The Review is always last.** It shows what **you pay** and what **you get**, and reminds you when an action can't be undone, before you sign.
 * **Then a Done screen.** It confirms what you made and proposes a **Recommended next** step, carrying what you just created, sometimes with one or two others. If you came from a token's page, a **Back to** button takes you there.
 
