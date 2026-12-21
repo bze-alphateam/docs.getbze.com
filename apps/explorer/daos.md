@@ -32,7 +32,7 @@ The explorer also remembers more. Once a DAO proposal is finished, anyone can cl
 
 Each row shows the DAO's name and number (for example **CTL Council** #1), a badge when it has proposals open for voting, and:
 
-* **Type**: **Member list** (a fixed list of members, one vote each) or **Stakers** (voting power is the stake in the DAO's reward programs, counted only if it joined before the proposal). Hover the tag for that one-line explanation.
+* **Type**: **Member list** (a fixed list of members, one vote each) or **Stakers** (voting power is the stake in the DAO's reward programs). Hover the tag for a one-line explanation.
 * **Admin**: who runs the DAO. **Self-governed** means nobody does: only the DAO's own proposals can change it. Otherwise you see the admin's account, or another DAO when a DAO runs a DAO.
 * **Created**: how long ago it was created.
 
@@ -59,14 +59,14 @@ Every token the DAO holds, with its value. **Open the account page** takes you t
 
 ### Members or Electorate
 
-For a member-list DAO, the **Members** tab lists every member. For a stakers DAO, the **Electorate** tab lists the reward programs whose stakers vote, with the token staked in each and how much is **Staked now**. Only stake that joined before a proposal was submitted counts towards that proposal.
+For a member-list DAO, the **Members** tab lists every member. For a stakers DAO, the **Electorate** tab lists the reward programs whose stakers vote, with the token staked in each and how much is **Staked now**. For each proposal, the stake that was already in place when it was submitted counts. Stake added afterwards, including top-ups, counts only on later proposals.
 
 ### Proposals
 
-Every proposal of the DAO, newest first, with its status and when voting ends or ended. Proposals still in voting carry a live vote bar. Narrow the list by status:
+Every proposal of the DAO, newest first, with its status and when voting ends or ended. Proposals still in voting carry a live vote bar. Narrow the list with **All** or one of these statuses:
 
 * **Voting**: open for votes.
-* **Passed (executed)**: it passed and what it asked for was carried out.
+* **Passed**: it passed and what it asked for was carried out. On the proposal itself the tag reads **Passed (executed)**.
 * **Failed to execute**: it passed, but carrying it out failed. Anyone can retry it for a while.
 * **Rejected**: it did not get enough votes.
 * **Expired**: it passed, carrying it out failed, and nobody retried in time.
@@ -92,7 +92,7 @@ The tiles show the **Yes**, **No** and **Abstain** votes and the **Turnout**, ea
 
 The **Overview** tab has:
 
-* **Result**: the checks the proposal is measured against, ticked or not. **Enough turnout** compares the turnout to the quorum; **Yes above the threshold** compares the Yes votes to the threshold (a tie fails). An expedited proposal also shows the bars it needs to be settled early. When voting is over, a note says that anyone can now settle it.
+* **Result**: the checks the proposal is measured against, ticked or not. **Enough turnout** compares the turnout to the quorum; **Yes above the threshold** compares the share of Yes among the Yes and No votes to the threshold. Yes has to be above the threshold, so with a threshold of 50% or more a tie fails. An expedited proposal also shows the bars it needs to be settled early. When voting is over, a note says that anyone can now settle it.
 * **Outcome**: how it ended, with the transaction that settled it, and what happened to the deposit: refunded to the proposer, or kept and where it went.
 * **What this proposal does**: the actions it runs, in plain words, carried out from the DAO's treasury account. A proposal without actions is a text proposal: it changes nothing on the chain by itself. **From the proposer** opens the text the proposer wrote.
 
