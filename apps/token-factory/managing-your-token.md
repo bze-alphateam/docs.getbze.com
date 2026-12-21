@@ -127,7 +127,7 @@ Give admin rights to another address, for example a team multisig, a DAO or anot
 * **Stays the same**: everyone keeps their tokens; pools, markets and rewards keep running; anyone can still burn the tokens they hold on Burner; the fee settings stay as they are.
 * **Supply, fixed from now on**, and a check of your setup: whether the description is filled in and the brand kit is set, because once you renounce they stay as they are.
 
-Minting is gone for everyone, forever: nothing can turn it back on. The rest is gone for you; only an admin appointed by a vote of BZE stakers could ever change it again (see below).
+Minting is gone for everyone, forever: nothing can turn it back on. The rest is gone for you. Once a token is renounced, the only way it can get an admin again is a governance vote: BZE stakers can vote on a public proposal to appoint a new admin for any Token Factory token (see [Voting on Proposals](../staking/governance-voting.md#giving-a-token-a-new-admin)). That admin could edit the name, logo, description, brand kit and fees, but could never mint. It's rare, it's the whole community's decision and it's not a way to get your admin back, so count on anything you haven't set by then, such as a description or brand kit, staying unset.
 
 To confirm, type the token's ticker exactly and select **Renounce admin**, or **Keep admin** to back out.
 
@@ -136,7 +136,7 @@ To confirm, type the token's ticker exactly and select **Renounce admin**, or **
 {% endhint %}
 
 {% hint style="danger" %}
-**Renouncing admin can never be undone**: not by you and not by BeeZee, and minting stays off for everyone, forever. The only thing that can give any Token Factory token a new admin, renounced or not, is a governance vote: BZE stakers can vote on a public proposal to appoint one (see [Voting on Proposals](../staking/governance-voting.md#giving-a-token-a-new-admin)). That admin could edit the name, logo, description, brand kit and fees, but could never mint. It's rare, it's the whole community's decision and it's not a way to get your admin back, so count on everything you haven't set by then, such as a description or brand kit, staying unset. Token Factory never suggests renouncing as a step; only do it when you are sure.
+**Renouncing admin can never be undone**: not by you, not by BeeZee. Minting stays off for everyone, forever. Token Factory never suggests it as a step; only do it when you are sure.
 {% endhint %}
 
 {% hint style="success" %}
