@@ -81,6 +81,8 @@ Every action costs a small network fee. On a token's page, that fee is paid **in
 
 A token can pay fees when it has a liquidity pool paired with BZE that holds enough BZE (a minimum set by the network), and its trading isn't paused.
 
+A token's creator may also add a small **network fee surcharge**: an extra percentage on network fees paid in that token, which goes to the token's community pool (or is burned). The token's page shows it under **Token details** (see [The token's fees](token-pages.md#the-tokens-fees)), and in the other BeeZee apps the fee-token list shows it next to each token before you choose one (see [Fees and settings](../../using-the-apps/fees-and-settings.md)).
+
 * **Prefer BZE?** Turn off **Pay network fees in TICKER** in **Settings**. The page remembers that choice for this token, in this browser.
 * **Leaving the page puts BZE back.** Paying in the token only applies while you're on its page. When you go back to the directory or open another token, fees return to BZE (or to that other token). Even if you close the browser on a token page, the Communities app switches you back to BZE the next time you open the directory.
 
