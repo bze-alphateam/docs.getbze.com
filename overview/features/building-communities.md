@@ -28,6 +28,12 @@ In short, everything the BeeZee community does for BZE, your community can do fo
 **For example.** A gaming guild launches **$GUILD**, gives it a brand kit, rewards the members who stake it in its compounded reward, and adds a $GUILD–BZE pool so fees are paid in $GUILD. It shares its Communities page as the guild's website, and when it starts a burning raffle for $GUILD, members find the raffle card right on that page. The guild never wrote a line of blockchain code — and to its members, it feels like they have a network of their own.
 {% endhint %}
 
+Your community can also **decide together**. With a DAO, the people who stake your token, or a council you choose, vote on how to spend a shared treasury, and the network carries out what they decide:
+
+{% content-ref url="daos.md" %}
+[daos.md](daos.md)
+{% endcontent-ref %}
+
 See your token's page from a member's side:
 
 {% content-ref url="../../apps/communities/token-pages.md" %}
