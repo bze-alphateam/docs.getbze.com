@@ -29,7 +29,7 @@ Moving tokens between chains is open to everyone, but it isn't unlimited. A few 
 * **Daily limits.** BZE can only cross each route up to a daily limit, in each direction. It is far above everyday use; a transfer over it is refused and you can retry after the reset or split it. Other tokens have no limit at the time of writing, but governance can add one. See [Transfer limits](../../using-the-apps/transfer-limits.md).
 * **Stopped routes and blocked tokens.** In an emergency the [guardian](guardian.md) can close a route to one chain, or block a token from crossing chains at all. Inside BeeZee the token keeps working as usual, and only a governance vote can reopen the route or unblock the token.
 
-Your coins are never stuck in between. A transfer out of BeeZee that isn't allowed is refused before anything leaves your wallet, and a transfer in is refunded to your address on the chain you sent from. Transfers already on their way when a route closes still finish or are refunded. The wallet's Deposit and Withdraw forms show the room left today and mark stopped routes before you sign; see [Deposits & Withdrawals](../../using-the-apps/deposits-and-withdrawals.md).
+Your coins are never lost in between. A transfer out of BeeZee that isn't allowed is refused before anything leaves your wallet, and a transfer in is refunded to your address on the chain you sent from. Transfers already on their way when a route closes still finish or are refunded. The wallet's Deposit and Withdraw forms show the room left today and mark stopped routes before you sign; see [Deposits & Withdrawals](../../using-the-apps/deposits-and-withdrawals.md).
 
 {% content-ref url="guardian.md" %}
 [guardian.md](guardian.md)
