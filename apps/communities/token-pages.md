@@ -135,23 +135,19 @@ When a burning raffle is running for the token, a **Burn raffle** card appears u
 
 At the bottom, **Token details** lists the **Ticker**, the **Decimals**, the **Supply control** (whether the creator can still mint more, or has given that up for good), the **Creator** and the token's full ID (shown as **Denom**) with a **Copy** button.
 
-### The token's fees
+When the token has fee settings of its own, chosen by whoever controls it in Token Factory, **Token details** also shows a **Fees** group:
 
-A token's creator can give it its own fee settings in Token Factory. When a token has any of them, **Token details** shows a **Fees** group:
-
-* **Community pool**: the address that collects the token's fees, with a **Copy** button, and how much of the token it **holds** right now. When the token has no community pool, this reads **None: fees in TICKER are burned**.
+* **Community pool**: the address that collects the token's fees, with a **Copy** button, and how much of the token it holds right now. When the token has no community pool, this reads **None: fees in TICKER are burned**.
 * **Transfer fee**: a small percentage added on top of app fees you pay in the token, such as the fee for creating a market or placing an order. It never applies to plain sends between wallets or to transfers to other networks.
 * **Network fee surcharge**: a percentage added to the network fee when you pay that fee in the token, shown as **+N% when TICKER pays the network fee**. Paying the network fee in BZE never costs the surcharge.
 
-A line under the group says where the money goes: the transfer fees and network fee surcharges paid in the token go to its community pool, or are burned when it has none. The community pool also collects the share of the token's trading fees that would otherwise fund BeeZee's own community pool: when someone sells the token in one of its liquidity pools, that share of the fee, paid in the token, lands in the token's community pool.
+A line under the group says where the money goes: the transfer fees and network fee surcharges paid in the token go to its community pool, or are burned when it has none. The community pool also collects the share of the token's trading fees that would otherwise fund BeeZee's own community pool: when someone sells the token in one of its liquidity pools, that share of the fee, paid in the token, lands in the token's community pool. If a token has none of these settings, the **Fees** group doesn't appear at all.
 
 {% hint style="info" %}
-**The creator sets them, within limits.** The transfer fee can be at most 5% and the network fee surcharge at most 200%. The creator can change both, or the community pool, at any time, and a change applies from the next block. If a token has none of these settings, the **Fees** group doesn't appear at all.
+**Fees have limits.** The transfer fee can be at most 5% and the network fee surcharge at most 200%. Whoever controls the token (see **Supply control**) can change them, or the community pool, and a change applies from the next block. Once control is given up for good, the settings stay as they are.
 {% endhint %}
 
-{% hint style="success" %}
-**For example.** The gaming guild gives **$GUILD** a community pool and a network fee surcharge of 50%. When members pay their network fees in $GUILD on the guild's page, a third of each fee goes to the community pool. A few months later, **Token details** shows a community pool that **holds 12,000 GUILD**, all of it from fees members paid in $GUILD, ready for the guild to spend on prizes.
-{% endhint %}
+On the gaming guild's page, **Token details** might show a community pool holding 12,000 GUILD, all of it from fees members paid in $GUILD.
 
 {% hint style="success" %}
 **For example.** The gaming guild gives **$GUILD** a brand kit in purple and gold with the Space Grotesk font, then shares its Communities page as the guild's website. Members land on a page that looks like the guild's own: the price at the top, **Stake GUILD** one tap away, a chart of the $GUILD–BZE pool, and a burn counter that ticks down to the next burn.
