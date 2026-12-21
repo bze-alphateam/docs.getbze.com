@@ -27,8 +27,12 @@ From nothing to a token people can buy, stake and find in their wallets. Four st
 3. **Make it stakable.** Create a compounded reward, then add a daily prize so stakers have something to earn. Home → **Create staking rewards** → **Compounded reward** → **Create**. See [Growing Your Community](growing-your-community.md#compounded-reward).
 4. **Get your logo in every wallet.** Run the registry guide from your token's page. See [Making It Official](making-it-official.md#get-your-logo-in-every-wallet).
 
+{% hint style="info" %}
+**Optional, and permanent: fixing the supply.** Some projects eventually promise that no more tokens can ever be minted, so everyone sees **Fixed supply**. It's not part of the launch. The gentler way is to [turn off minting for good](managing-your-token.md#turn-off-minting-for-good) under **Supply** on your token's page: you stay the admin and can still edit your token's page and fees. Neither way can ever be undone.
+{% endhint %}
+
 {% hint style="danger" %}
-**Optional, and permanent: renouncing admin.** Some projects eventually give up admin so everyone sees **Fixed supply** and knows no more tokens can ever be minted. It's not part of the launch: it lives on your token's page under **Permissions**, and it can never be undone. A description or brand kit you haven't added by then can never be added. See [Renounce admin](managing-your-token.md#renounce-admin).
+**Renouncing admin goes further.** It also fixes the supply, but you give up admin for good. A description or brand kit you haven't added by then can never be added. It lives under **Permissions** on your token's page. See [Renounce admin](managing-your-token.md#renounce-admin).
 {% endhint %}
 
 ## Get noticed by another community
