@@ -48,7 +48,7 @@ A few actions carry a fixed **feature fee** on top of the network fee: creating 
 | Order-book trading fees (maker and taker)                     | The **burner**: burned on the next scheduled burn      |
 | Creating a token, a market or a pool                          | The **community pool**                                 |
 | Starting or adding to rewards                                 | The **community pool**                                 |
-| Creating a DAO                                                | The **burner**                                         |
+| Creating a DAO                                                | The **burner** at the time of writing (governance can send it to the community pool) |
 | A DAO's proposal costs, and deposits it keeps                 | The **burner** or the DAO's own treasury, as each DAO chose |
 | A token's transfer fee and gas surcharge                      | That token's **community pool**, or the **burner** if it has none |
 | CoinTrunk: paid articles, and a share of every tip            | The **community pool**                                 |

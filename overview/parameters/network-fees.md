@@ -34,7 +34,7 @@ Values are shown **at the time of writing**. Governance can change them, so chec
 
 ## Minimum BZE liquidity for fee tokens
 
-**What it does.** Decides which tokens can pay network fees. A token qualifies only when its pool with BZE holds **more than** this much BZE. The same minimum also decides whether the network can swap your token into BZE to cover a feature fee.
+**What it does.** Decides which tokens can pay network fees. A token qualifies only when its pool with BZE holds **more than** this much BZE. Once a token qualifies, the network keeps swapping it into BZE to cover feature fees until its pool falls below about three quarters of this minimum.
 
 **Who it affects.** Anyone who pays fees in a token other than BZE, and every project that wants its token to work as a fee token.
 
