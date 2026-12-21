@@ -45,7 +45,7 @@ This can't change later, so pick the one that fits how your group works.
 
 ## Token: whose stakers will vote?
 
-For a stakers DAO, pick the token its voters stake. The list shows the tokens made in Token Factory, each with how much of it is staked, or a note when it can't vote yet (nobody stakes it, or none of its rewards locks long enough).
+For a stakers DAO, pick the token its voters stake. The list shows the tokens made in Token Factory, each with how much of it is staked. A token nobody stakes yet is marked so: you can still pick it, but the DAO will need an admin until people stake (see the Admin step). A token with no reward that locks long enough is marked too.
 
 The form then ticks the token's rewards that can vote for you: its compounded reward (the one the Communities app calls its [holders pool](../communities/holders-pool.md)) and its simple rewards, up to the limit, with the most staked first. If the token has more qualifying simple rewards than a DAO can use, a line under the question says only the ones with the most stake count.
 
@@ -72,7 +72,6 @@ For a stakers DAO, this step lists the token's rewards: the **Compounded reward*
 A reward that can't be picked stays in the list, greyed out, with the reason:
 
 * its unstaking takes less than **5 days** (at the time of writing), so stake could leave and vote again from another wallet;
-* it stakes a different token from the ones you already picked;
 * you've already picked as many simple rewards as a DAO can use.
 
 {% hint style="success" %}
@@ -124,14 +123,14 @@ Cost and deposit can be paid in BZE, in the token your stakers stake, or in anot
 
 The last step lists everything you chose: type, name, description, voters, admin, the rules in one sentence, who can propose, and the proposal cost and deposit in plain words.
 
-Under them, **What leaves your wallet** shows the **Creation fee**: **50,000 BZE** at the time of writing, and where it goes (the burner at the time of writing; where it goes is a network setting). It's paid in your [fee token](../../overview/features/fee-token.md) when that can be swapped to BZE, otherwise in BZE, and the box tells you whether you hold enough. Creating the DAO costs nothing more than this fee and the usual network fee.
+Under them, **What leaves your wallet** shows the **Creation fee**: **50,000 BZE** at the time of writing, and where it goes (the burner at the time of writing; where it goes is a network setting). It's paid in your [fee token](../../overview/features/fee-token.md) when that can be swapped to BZE, otherwise in BZE, and the box tells you whether you hold enough.
 
 A last line reminds you what's permanent: the DAO, its address and its type can't be deleted; everything else can change by proposal.
 
 Select **Create DAO · pay** (the button names the fee) and approve in your wallet. Once the transaction goes through, the DAO is created and the Factory shows it, with its number and ways to open it.
 
 {% hint style="info" %}
-**If the wallet seems stuck.** When the transaction was sent but isn't confirmed yet, the form says **Waiting for the chain** and won't send it again: use **Check again**. If it went through but the form couldn't read the new DAO's number, it says **The DAO was created**; find it in the [DAOs list](finding-daos.md).
+**If the wallet seems stuck.** When the transaction was sent but isn't confirmed yet, the form says **Waiting for the chain** and won't send it again: use **Check again**.
 {% endhint %}
 
 ## A DAO run by another DAO

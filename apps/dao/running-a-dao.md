@@ -56,7 +56,7 @@ A proposal is decided by the rules and the voters it started with. When a change
 
 A member list always keeps at least one member, and holds up to **128** at the time of writing.
 
-Members can also ask for a change themselves. On the new-proposal page, **Request to join** fills in a proposal that adds your address, when the DAO lets anyone propose and you're not a member yet. **Leave**, for a member, fills in one that removes you. It isn't offered to the last member, since a DAO needs at least one.
+Members can also ask for a change themselves. **Request to join** (on the DAO's **Who votes** card and on the new-proposal page) fills in a proposal that adds your address, when the DAO lets anyone propose and you're not a member yet. **Leave**, on the new-proposal page for a member, fills in one that removes you. It isn't offered to the last member, since a DAO needs at least one.
 
 {% hint style="success" %}
 **For example.** A new reader joins the book club. One of the seven members proposes **Change the members** with the new address; once it passes, the club has eight members, and the newcomer votes from the next proposal on.
@@ -114,7 +114,7 @@ While a nomination is pending, the card shows who was nominated, and **Withdraw 
 
 ### Change admin to its own voters
 
-This hands the DAO to its voters for good, at once, with no accept step: from then on, only proposals its voters pass can change it. It needs voters who can vote right now (at least one member, or for stakers, someone staking in its rewards) and no pending nomination. Tick **I understand I lose every admin power over** the DAO, type **confirm**, and select **Hand to its voters**.
+This hands the DAO to its voters at once, with no accept step, and you can't take it back: from then on, only proposals its voters pass can change it. It needs voters who can vote right now (at least one member, or for stakers, someone staking in its rewards) and no pending nomination. Tick **I understand I lose every admin power over** the DAO, type **confirm**, and select **Hand to its voters**.
 
 {% hint style="danger" %}
 **You can't take it back.** Once you've handed the DAO to its voters, you're no longer its admin, and nothing you do can change that. Only the voters could give the DAO an admin again, by passing a **Change admin** proposal.
