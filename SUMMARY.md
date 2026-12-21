@@ -75,6 +75,8 @@
 * [BeeZee DAO](apps/dao/README.md)
   * [Overview](apps/dao/overview.md)
   * [Finding and Joining DAOs](apps/dao/finding-daos.md)
+  * [Proposals and Voting](apps/dao/proposals-and-voting.md)
+  * [Making a Proposal](apps/dao/making-a-proposal.md)
 * [BZE Explorer](apps/explorer/README.md)
   * [Overview](apps/explorer/overview.md)
   * [Validators Hall of Fame](apps/explorer/validators-hall-of-fame.md)

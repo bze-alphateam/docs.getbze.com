@@ -41,7 +41,7 @@ Connect a wallet with the button in the top bar (see [Connecting a Wallet](../..
 * The **My DAOs** switch on the list, and a **You** column showing your role in each DAO.
 * The **Your voting power** card on every DAO's page.
 * **Request to join** on DAOs that let you ask, and **Send to treasury** to give a DAO tokens.
-* Voting and making proposals.
+* [Voting](proposals-and-voting.md) and [making proposals](making-a-proposal.md).
 
 {% content-ref url="finding-daos.md" %}
 [finding-daos.md](finding-daos.md)

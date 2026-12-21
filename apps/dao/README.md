@@ -25,3 +25,11 @@ BeeZee DAO is where groups on BeeZee decide together. Every DAO has its own page
 {% content-ref url="finding-daos.md" %}
 [finding-daos.md](finding-daos.md)
 {% endcontent-ref %}
+
+{% content-ref url="proposals-and-voting.md" %}
+[proposals-and-voting.md](proposals-and-voting.md)
+{% endcontent-ref %}
+
+{% content-ref url="making-a-proposal.md" %}
+[making-a-proposal.md](making-a-proposal.md)
+{% endcontent-ref %}
