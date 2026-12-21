@@ -65,6 +65,7 @@
   * [Making It Official](apps/token-factory/making-it-official.md)
   * [Guides and Strategies](apps/token-factory/playbooks.md)
   * [Managing Your Token](apps/token-factory/managing-your-token.md)
+  * [A DAO for Your Token](apps/token-factory/dao-for-your-token.md)
 * [Communities](apps/communities/README.md)
   * [Overview](apps/communities/overview.md)
   * [Discovering Tokens](apps/communities/discovering-tokens.md)
