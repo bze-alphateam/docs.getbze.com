@@ -72,6 +72,31 @@ Joining a program from **Ways to earn TICKER** works the same way, with a **Stak
 [staking-and-earning.md](../dex/staking-and-earning.md)
 {% endcontent-ref %}
 
+## Programs that vote in a DAO
+
+A program can also be how a [stakers DAO](../../overview/features/daos.md) votes: everyone staking in it gets a say in that DAO, weighted by their stake. One program can vote in several DAOs, and a DAO can only pick programs whose unlock time is at least **5 days**, at the time of writing (check the **DAOs** group on the [Chain parameters](https://explorer.getbze.com/parameters?group=dao) page of the BZE Explorer).
+
+When a program votes in a DAO, its **Stake** and **Unstake** dialogs say so, naming the DAO with a link to its page in the DAO app:
+
+* **No vote going on.** Staking shows a short line, like "This program's stake votes in DAO Guild Council." Unstaking shows nothing: it only matters for proposals submitted later.
+* **A vote going on.** Staking warns: "Stake you add now won't count on its 1 open proposal; the stake you already have here still counts, before or after you vote." Unstaking warns: "Leaving now lowers your votes on 1 open proposal of DAO Guild Council, and joining again won't bring them back."
+
+The notices only explain: they never stop you from staking or unstaking.
+
+Here's what happens to your votes:
+
+* **Stake you already had when a proposal was submitted counts on it**, whether you vote before or after adding more.
+* **Stake you add later counts only on proposals submitted after it**, whether it's your first stake or a top-up. Topping up never takes away the votes of the stake you already had.
+* **Unstaking while a vote is on takes your stake out** of the open proposals, even if you've already voted, and staking again doesn't bring it back on them. Once a proposal's voting time is over its result is final, so unstaking then changes nothing on it.
+
+{% hint style="info" %}
+The notices need BZE Scan, the service behind the explorer. If it isn't answering, the dialogs show no notice, but the rules above still apply.
+{% endhint %}
+
+{% content-ref url="../../overview/features/daos.md" %}
+[daos.md](../../overview/features/daos.md)
+{% endcontent-ref %}
+
 Running a program of your own? Token Factory walks you through it:
 
 {% content-ref url="../token-factory/growing-your-community.md" %}
