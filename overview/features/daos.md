@@ -39,7 +39,7 @@ Everything a DAO does starts as a **proposal**: a title, a summary and the actio
 
 * **Who can propose** is one of the DAO's rules: only its voters, or anyone.
 * **Proposing can cost something.** A DAO may ask a **proposal cost**, which you never get back, and/or a **deposit**, which you get back or lose depending on the DAO's rules (for example, kept if the proposal is rejected). The DAO app shows both before you submit.
-* **Voting.** Voters pick **Yes**, **No** or **Abstain** until the voting time ends, and they can change their vote as often as they like until then.
+* **Voting.** Voters pick **Yes**, **No** or **Abstain** until the voting time ends, and they can change their vote to another option until then.
 * **The rules are fixed when a proposal opens.** If the DAO later changes its rules or its staking programs, proposals already open are still decided by the rules they started with.
 
 A proposal **passes** when enough voters took part (the **turnout**) and **Yes** got more than the DAO's yes share of the Yes and No votes. Abstain counts for the turnout, not for either side. Yes has to be strictly **more than** that share, so with the usual 50% a tie fails.
@@ -66,7 +66,7 @@ When the voting time is over, the proposal has to be **settled**: one transactio
 
 ### Expedited proposals
 
-A DAO can allow **expedited** proposals for decisions that can't wait. They have a shorter voting time, and they can be settled **early**, before the voting time is over, once enough of **all** the DAO's voting power has voted Yes. That's a higher bar than a normal vote, because it is measured against everyone who could vote, not just the people who did.
+A DAO can allow **expedited** proposals for decisions that can't wait. They have a shorter voting time, and they can be settled **early**, before the voting time is over, once enough of **all** the DAO's voting power has voted, and enough of it has voted Yes. That's a higher bar than a normal vote, because both are measured against everyone who could vote, not just the people who did.
 
 A stakers DAO's expedited proposal can only settle early **24 hours** after it opened, at the time of writing, so stakers always get time to react. A member list has no such wait: its members are a fixed list with one vote each.
 
@@ -75,7 +75,7 @@ A stakers DAO's expedited proposal can only settle early **24 hours** after it o
 A DAO is run in one of two ways:
 
 * **By its voters.** It has **no admin**: every change, every payment, goes through a proposal and a vote.
-* **By an admin.** A person, or another DAO, can act for the DAO at once, without a vote. An admin can do **anything** the DAO can, including **spending its treasury** and changing its rules and members. The voters can't remove an admin.
+* **By an admin.** A person, or another DAO, can act for the DAO at once, without a vote. An admin can do **almost anything** the DAO can, including **spending its treasury** and changing its rules and members. The one thing it can't do as the DAO is let another account act for the DAO or pay that account's fees: only a proposal the voters pass can do that. The voters can't remove an admin.
 
 An admin hands the DAO over in two steps: it **nominates** a new admin, and the nominee **accepts**. An admin can also hand the DAO **to its voters** for good; from then on, it has no admin. A DAO that is run by another DAO is called its **SubDAO**.
 
@@ -87,9 +87,9 @@ An admin hands the DAO over in two steps: it **nominates** a new admin, and the 
 
 Anyone can create a DAO in the [Token Factory](https://factory.getbze.com/dao/new). A short guided form asks who votes, the DAO's name, who can change it without a vote (nobody, you for now, or another address or DAO) and how decisions are made. Ready-made rule sets get you started, and you can adjust every number.
 
-Creating a DAO costs a one-time **creation fee**: **50,000 BZE**, burned, at the time of writing. Like other feature fees, it can be paid in your preferred fee token (see [Any Token as a Fee Token](fee-token.md)).
+Creating a DAO costs a one-time **creation fee**: **50,000 BZE**, sent to be burned, at the time of writing (both the amount and where it goes are network settings). Like other feature fees, it can be paid in your preferred fee token (see [Any Token as a Fee Token](fee-token.md)).
 
-A token's page in the Token Factory also offers **Create a DAO for** that token: a stakers DAO that the token's stakers vote in. Anyone can start one.
+A token's page in the Token Factory also offers **Create a DAO for** that token: a stakers DAO that the token's stakers vote in. Anyone can start one, as long as the token has a reward people stake it in with an unstaking time of at least 5 days; if it doesn't, the page says why and links to creating one.
 
 {% hint style="info" %}
 DAO transactions are signed in a way a **Ledger** can't approve yet. To vote, propose or create a DAO, use a software wallet.
