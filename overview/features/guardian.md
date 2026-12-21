@@ -52,6 +52,19 @@ Every action below can also be taken by a governance vote. Each one applies to *
 Some of these brakes can stop you from moving coins for a while, for example closing a route stops withdrawals to that chain, and switching off sending stops transfers. They never take anything from you: when governance lifts them, your coins are exactly where you left them.
 {% endhint %}
 
+## What you'll see in the apps
+
+The apps check for these brakes before you sign anything, so you find out on the form itself instead of from a failed transaction:
+
+* **A switched-off action.** The form shows a **"This action is paused on BeeZee for now."** notice and its button is disabled. If the action gets paused while the form is already open, sending it ends with the same message.
+* **A closed route or a blocked token.** In the **Deposit** and **Withdraw** forms, a closed route (and a token that can no longer cross chains) carries a small **stopped** tag in the list. Pick it and you see **"Transfers on this route are stopped for now."** or **"Transfers of this token to and from other chains are stopped for now."**, and the form can't be sent. A transfer limit lowered to nothing reads **"Transfers out on this route are stopped for now."** or **"Deposits on this route are stopped for now."** (see [Transfer limits](../../using-the-apps/transfer-limits.md)).
+* **Halted trading.** The DEX marks the token with a red **Trading halted** badge (see [Halted tokens](usdc-and-retired-tokens.md#halted-tokens)).
+* **Paused burning.** On the Burner, the countdown to the next burn is replaced by **"Burning is paused for now"**: coins wait in the burner and are burned right after it resumes, and raffles keep running.
+
+{% hint style="success" %}
+**For example.** A gaming guild's **$GUILD** token comes to BeeZee from another chain, and that chain runs into trouble. The guardian closes the route straight away. For the guild's members, $GUILD shows as **stopped** in the Deposit and Withdraw forms, but it keeps working inside BeeZee: they can still trade it and send it to each other. Once the other chain is fixed, someone puts forward a proposal to reopen the route, stakers vote it through, and transfers work again.
+{% endhint %}
+
 ## What the guardian can never do
 
 * **Take, move or spend anyone's coins.** It has no access to any wallet, pool or order, and it can't create new coins.
