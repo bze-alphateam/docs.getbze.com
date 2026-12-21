@@ -52,7 +52,7 @@ Leave the list empty for a **text-only proposal**. Nothing runs when it passes; 
 Select **Add an action** to choose one. The **Basics** are:
 
 * **Pay from the treasury**: send tokens the DAO holds to an address. Enter the **Amount** (or **Max** for all of it), pick one of the tokens in the treasury, and the address it goes **To** (it starts with `bze1`). If the treasury holds less than that today, you can still submit, and the composer warns you: if the treasury is still short when the proposal is settled, the payment fails, and the proposal can be retried once the money is there. To pay several people or tokens, add one payment for each.
-* **Custom message (advanced)**: any other action, written as JSON. It runs as the DAO, so the DAO must be the one that signs it: put the DAO's address wherever the message names who sends or signs it, and the composer refuses anything else. Only the kinds of actions the BZE apps use are accepted, and a DAO can never settle a proposal itself.
+* **Custom message (advanced)**: any other action, written as JSON. It runs as the DAO, so the DAO must be the one that signs it: put the DAO's address wherever the message names who sends or signs it, and the composer refuses anything else. The composer accepts only the kinds of actions the BZE apps use (a limit of the app, not of the DAO), and a DAO can never settle a proposal itself.
 
 The other groups in the list are for running the DAO itself: **This DAO** (its name and description, its voting rules, its members or the stakers who vote, its admin), **SubDAOs** (creating a DAO it runs, and acting for one), and **Other DAOs** (accepting a nomination to run another DAO). They're described on the Running a DAO page.
 
@@ -68,7 +68,7 @@ The **Before you submit** card shows what submitting costs, by the DAO's own rul
 * **Back to you**: when you get the deposit back: **Always, whatever the result**, **Only if it passes** or **Never**. A deposit that isn't returned is burned or goes to the DAO's treasury, and the card says which. Cancelling your own proposal counts as not passing.
 * **Cost**: a fee paid now and never refunded, burned or sent to the treasury, or **None**.
 
-Both are paid in their own token, never swapped, and the network fee comes on top. **You hold** checks your balance against them. The card also says whether you can propose here and how many proposal slots are in use.
+Each is paid in the coin the DAO chose for it, exactly as shown: it is never swapped from your fee token, and the network fee comes on top. **You hold** checks your balance against them. The card also says whether you can propose here and how many proposal slots are in use.
 
 Select **Submit proposal** and approve in your wallet. Before anything is signed, the network checks the proposal: if it would be refused, you see why and nothing is sent. Once it's created, the app opens your new proposal's page, where voting has already begun.
 
