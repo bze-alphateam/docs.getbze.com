@@ -28,7 +28,14 @@ Values are shown **at the time of writing**. Governance can change them, so chec
 
 **At the time of writing:** **every 4 weeks**.
 
-**Where it comes from.** The order-book trading fees go to the burner (see [DEX Parameters](dex.md)), as does any share of a pool's swap fees its creator sent to burning. Together with what people burn by hand, that's what each scheduled burn destroys.
+**Where it comes from.** Besides what people burn by hand, the burner collects:
+
+* the order-book trading fees (see [DEX Parameters](dex.md)),
+* any share of a pool's swap fees that is set to go to burning,
+* the fee for creating a DAO, and the proposal costs and kept deposits of every DAO that sends them to burning (see [DAO Parameters](dao.md)),
+* the transfer fee and gas surcharge of tokens that have no community pool of their own (see [Token Factory Parameters](token-factory.md)).
+
+BZE and tokens made with Token Factory are burned on the next scheduled burn. Coins bridged in from other chains can't be burned on BeeZee, so they're **locked forever** instead: nobody can take them back. When such a coin has a pool with BZE, small parts of it can be added to that pool as liquidity, which stays locked too. Two settings on the explorer's Burner list cap that: each move takes at most **3%** of the pool's reserve, and the next move of the same coin waits at least **1,000 blocks**, at the time of writing.
 
 {% content-ref url="../../apps/burner/burning-tokens.md" %}
 [burning-tokens.md](../../apps/burner/burning-tokens.md)
