@@ -21,3 +21,7 @@ Token Factory is the app for creating your own token on BeeZee and growing it in
 {% content-ref url="overview.md" %}
 [overview.md](overview.md)
 {% endcontent-ref %}
+
+{% content-ref url="dao-for-your-token.md" %}
+[dao-for-your-token.md](dao-for-your-token.md)
+{% endcontent-ref %}

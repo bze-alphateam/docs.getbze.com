@@ -99,11 +99,15 @@ The admin gets **Edit**, which opens a form with **Community pool (optional)** (
 * **Compounded reward**: its unstaking lock, minimum stake and status, and each daily prize with **Extend**, plus **Add daily prize** and a **DEX** link to the reward's page. If the token isn't stakable yet, **Make TICKER stakable** has a **Create** button that leads to the compounded reward form.
 * **Simple rewards** where people stake this token or its LP shares, each with **Extend**, **Airdrop** once someone stakes it, and a **DEX** link.
 
+**Create a DAO for TICKER** is open to anyone: it creates a DAO voted by the people who stake the token, in its rewards with a long enough lock. See [A DAO for Your Token](dao-for-your-token.md#create-a-dao-for-your-token).
+
 To airdrop to the token's stakers, use **Airdrop tokens**. See [Growing Your Community](growing-your-community.md#airdrop-tokens).
 
 ## Permissions
 
 The last section of the page says who the admin is, read live from the network: **Admin: your wallet**, another address, or **Admin renounced**. If the app can't check, it says so and keeps the admin actions hidden until it knows.
+
+When the admin is a DAO, the section names it, for example **Admin: DAO Honey Guild (#7)**, says how it votes and links to it with **Open the DAO**. Changes to the token then go through the DAO. See [A DAO for Your Token](dao-for-your-token.md#a-token-run-by-a-dao).
 
 The admin can mint more (while minting is on) or turn minting off, edit the name and description, set the brand kit, change the fee settings, and transfer or renounce admin. For the admin, this section has two actions.
 

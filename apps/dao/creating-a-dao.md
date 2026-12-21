@@ -14,7 +14,7 @@ layout:
 
 # Creating a DAO
 
-You create a DAO in [Token Factory](https://factory.getbze.com/dao/new), not in the DAO app: open **Create a DAO** from the Factory's create page, answer a short guided form, pay a one-time fee and sign. Once it exists, you follow it and run it in BeeZee DAO.
+You create a DAO in [Token Factory](https://factory.getbze.com/dao/new), not in the DAO app: open **Create a DAO** from the Factory's create page, answer a short guided form, pay a one-time fee and sign. Once it exists, you follow it and run it in BeeZee DAO. Want a DAO for your own token, voted by its stakers? Start from the token's page instead: see [A DAO for Your Token](../token-factory/dao-for-your-token.md).
 
 New to DAOs? [DAOs](../../overview/features/daos.md) explains what they are, the two kinds and how votes work. This page walks you through the form.
 

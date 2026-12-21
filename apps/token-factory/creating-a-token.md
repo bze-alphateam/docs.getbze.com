@@ -39,6 +39,8 @@ Every token on BeeZee uses the same **6 decimals**, so there is nothing to set: 
 * **My wallet**: you stay the admin. Best while the project is young.
 * **Another address**: a team or multisig wallet becomes the admin from the start. Paste its BeeZee address (`bze1…`).
 
+The address can also be a **DAO**: search it by name or paste its address, and the wizard shows the DAO's name and number, how it votes and who controls it. The Review then names the DAO as the admin. See [A DAO for Your Token](dao-for-your-token.md).
+
 {% hint style="warning" %}
 **Check the address twice.** If you pick another address, that address gets the admin rights from the very first block, and only its owner can give them back.
 {% endhint %}

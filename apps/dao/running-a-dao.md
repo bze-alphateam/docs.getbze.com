@@ -25,7 +25,7 @@ Which one your DAO uses is shown in the **Who controls it** card on its page (se
 
 ## Changing the DAO by proposal
 
-On the DAO's page, open the **Proposals** tab and select **New proposal**. In the proposal, **+ Add an action** opens the list of things the DAO can do. Those about the DAO itself are under **This DAO**:
+On the DAO's page, open the **Proposals** tab and select **New proposal**. In the proposal, **+ Add an action** opens the list of things the DAO can do. Those about the DAO itself are under **This DAO** (how proposals work in general is on [Proposals and Voting](proposals-and-voting.md) and [Making a Proposal](making-a-proposal.md)):
 
 | Action                                         | What it does                                                                                     |
 | ---------------------------------------------- | ------------------------------------------------------------------------------------------------ |
@@ -38,7 +38,7 @@ On the DAO's page, open the **Proposals** tab and select **New proposal**. In th
 
 Only the actions that fit the DAO are offered: a member list has no **Change who votes**, a stakers DAO has no **Change the members**. One proposal can carry several actions, and when it passes they run together, all or nothing.
 
-How to write, submit, vote on and settle a proposal is the same as for any other proposal.
+Writing, submitting, voting on and settling it works as for any other proposal: see [Making a Proposal](making-a-proposal.md) and [Proposals and Voting](proposals-and-voting.md).
 
 ### Open proposals keep their rules
 
