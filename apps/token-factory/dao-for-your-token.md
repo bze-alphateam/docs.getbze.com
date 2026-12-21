@@ -16,7 +16,7 @@ layout:
 
 A token's community can decide together through a **DAO**: a group with its own treasury that decides by vote. Token Factory can create a DAO voted by the people who stake your token, and it lets the token's admin hand the token to a DAO, so that changes to the token need the DAO's say. If DAOs are new to you, start with [DAOs](../../overview/features/daos.md).
 
-DAOs are created here in Token Factory and run in the [BeeZee DAO](../dao/README.md) app, where their voters make proposals and vote.
+DAOs are created here in Token Factory (see [Creating a DAO](../dao/creating-a-dao.md)) and run in the [BeeZee DAO](../dao/README.md) app, where their voters make proposals and vote.
 
 ## Create a DAO for your token
 
@@ -76,6 +76,6 @@ What the DAO can change is what any admin can: it can mint (while minting is on)
 **For example.** The gaming guild wants its players to decide about **$GUILD**. Its holders pool locks staked tokens for 7 days, so on the $GUILD page **Create a DAO for GUILD** shows the guild's stakers as the voters. The founder creates the DAO with **Nobody: its voters decide** as admin and pays the fee in $GUILD. Then, under **Permissions**, the founder chooses **Transfer admin**, finds the new DAO by name, sees **Controlled by its voters** and confirms. From now on, minting more $GUILD or changing its fees needs a proposal the $GUILD stakers pass.
 {% endhint %}
 
-{% content-ref url="../dao/README.md" %}
-[README.md](../dao/README.md)
+{% content-ref url="../dao/creating-a-dao.md" %}
+[creating-a-dao.md](../dao/creating-a-dao.md)
 {% endcontent-ref %}
