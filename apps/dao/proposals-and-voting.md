@@ -29,7 +29,7 @@ Open a DAO's page (see [Finding and Joining DAOs](finding-daos.md)) and select t
 * **Passed**: proposals that passed and whose actions ran.
 * **Rejected**, **Expired** and **Cancelled**: proposals that ended that way.
 
-Each row shows the proposal's title, number and who proposed it, its status (with an **Expedited** tag when it can be settled early), how much of the vote is **Yes** and the **turnout** so far, and when voting ends or ended. Select a row to open the proposal.
+Each row shows the proposal's title, number and who proposed it, its status (with an **Expedited** tag on every expedited proposal), how much of the vote is **Yes** and the **turnout** so far, and when voting ends or ended. Select a row to open the proposal.
 
 If BZE Scan, the service behind the explorer, isn't answering, the tab can only show the **Active** proposals, read straight from the network. **Retry** tries BZE Scan again.
 
