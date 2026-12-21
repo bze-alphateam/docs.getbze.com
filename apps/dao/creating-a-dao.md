@@ -45,11 +45,11 @@ This can't change later, so pick the one that fits how your group works.
 
 ## Token: whose stakers will vote?
 
-For a stakers DAO, pick the token its voters stake. The list shows the tokens made in Token Factory, each with how much of it is staked. A token nobody stakes yet is marked so: you can still pick it, but the DAO will need an admin until people stake (see the Admin step). A token with no reward that locks long enough is marked too.
+For a stakers DAO, pick the token its voters stake. The list shows the tokens made in Token Factory, each with how much of it is staked. A token nobody stakes yet is marked so: you can still pick it, but the DAO will need an admin until people stake (see the Admin step). A token with no reward that locks for at least **5 days** (at the time of writing) is greyed out with **No reward with a 5+ day lock** and can't be picked.
 
 The form then ticks the token's rewards that can vote for you: its compounded reward (the one the Communities app calls its [holders pool](../communities/holders-pool.md)) and its simple rewards, up to the limit, with the most staked first. If the token has more qualifying simple rewards than a DAO can use, a line under the question says only the ones with the most stake count.
 
-If none of the token's rewards can vote yet, the form says so and offers two ways forward (shown here for $GUILD): **Make $GUILD stakable**, which creates its holders pool, or **Create a simple reward with at least 5 days of lock**. Come back once one exists.
+If you arrive from a token's own page (its **Create a DAO for** link) and none of its rewards can vote yet, the form says so and offers two ways forward (shown here for $GUILD): **Make $GUILD stakable**, which creates its holders pool, or **Create a simple reward with at least 5 days of lock**. Come back once one exists.
 
 ## Name: what is it called?
 
@@ -109,7 +109,7 @@ The fields, group by group:
   * **Yes**: Yes must be **more than** this share of the Yes and No votes. Abstain counts for the turnout only. Because it's "more than", a tie fails at 50%.
   * **Voting time**: how long voting lasts, in hours or days. It must be between **1 hour and 90 days** at the time of writing.
 * **Expedited**: switch expedited proposals on to let a proposer ask for a shorter vote that settles early once enough of **all** voters have voted Yes. You set its voting time and its own turnout and yes bars, which must be at least the normal ones. In a stakers DAO an expedited proposal can't settle until **24 hours** after it was submitted (at the time of writing), so its expedited voting time must be at least that long. Off means every proposal runs its full voting time.
-* **Who can propose**: **Members only** (or **Stakers only**), or **Anyone**. With **Anyone**, any address can submit, and people can ask to join a member list with **Request to join**.
+* **Who can propose**: **Members only** (or **Stakers only**), or **Anyone**. With **Anyone**, any address can submit, and on a member list people can ask to join with **Request to join**, shown while the DAO can take a new proposal (it has voters and isn't at its limit of open proposals).
 * **Proposal cost**: an amount paid when a proposal is submitted, never returned. Choose where it **Goes to**: **Burned** or **The DAO's treasury**. Leave it at 0 for none.
 * **Deposit**: an amount held while a proposal is voted on. Choose when it's **Returned** (**Always**, **Only if it passes** or **Never**) and where **Kept deposits go to** (**Burned** or **The DAO's treasury**).
 

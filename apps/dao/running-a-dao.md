@@ -58,7 +58,7 @@ Member changes work differently:
 
 A member list always keeps at least one member, and holds up to **128** at the time of writing.
 
-Members can also ask for a change themselves. **Request to join** (on the DAO's **Who votes** card and on the new-proposal page) fills in a proposal that adds your address, when the DAO lets anyone propose and you're not a member yet. **Leave**, on the new-proposal page for a member, fills in one that removes you. It isn't offered to the last member, since a DAO needs at least one.
+Members can also ask for a change themselves. **Request to join** (on the DAO's **Who votes** card and on the new-proposal page) fills in a proposal that adds your address. It shows only on a member list that lets anyone propose, when you're not a member yet, and only while the DAO can take a new proposal: it has voters and isn't at its limit of open proposals (**10** at the time of writing). **Leave**, on the new-proposal page for a member, fills in one that removes you. It isn't offered to the last member, since a DAO needs at least one.
 
 {% hint style="success" %}
 **For example.** A new reader joins the book club. One of the seven members proposes **Change the members** with the new address; once it passes, the club has eight members, and the newcomer votes from the next proposal on.
@@ -76,7 +76,7 @@ A **SubDAO** is a DAO that another DAO runs as its admin: a guild's council that
 
 * **Create a SubDAO** opens the creation form in a window over the proposal: type, name, voters, rules and review, with no admin step, since the parent DAO is its admin. The creation fee comes from the parent's treasury, and the SubDAO is created when the proposal passes. A stakers SubDAO can start with **None yet** as its voters and get them later; a member list needs at least one member.
 * **Manage** *its name* **(SubDAO)** appears for each SubDAO the DAO runs, with two actions:
-  * **Run actions as a SubDAO**: pay from the SubDAO's treasury, change its rules or members, and anything else the SubDAO can do, without a vote in the SubDAO.
+  * **Run actions as a SubDAO**: pay from the SubDAO's treasury, change its rules or members, and most other things, without a vote in the SubDAO. It acts as the SubDAO's admin, so the same few things the [Admin console](#run-actions-as-the-dao) refuses are refused here too; only a proposal the SubDAO's own voters pass can do them.
   * **Change the admin of a SubDAO**: nominate a new admin for it, withdraw that nomination, or **hand it to its own voters**, after which the parent no longer runs it.
 
 DAOs can nest like this, but a DAO can run actions through at most 5 levels of DAOs, counting itself. The **Who controls it** card on a SubDAO's page shows the whole chain up to whoever decides in the end.
