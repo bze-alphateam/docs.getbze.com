@@ -32,7 +32,7 @@ From nothing to a token people can buy, stake and find in their wallets. Four st
 {% endhint %}
 
 {% hint style="danger" %}
-**Renouncing admin goes further.** It also fixes the supply, but you give up admin for good. A description or brand kit you haven't added by then can never be added. It lives under **Permissions** on your token's page. See [Renounce admin](managing-your-token.md#renounce-admin).
+**Renouncing admin goes further.** It also fixes the supply, but you give up admin for good. After that, you can't add a description or brand kit you skipped. It lives under **Permissions** on your token's page. See [Renounce admin](managing-your-token.md#renounce-admin).
 {% endhint %}
 
 ## Get noticed by another community
