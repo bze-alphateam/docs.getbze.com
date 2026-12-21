@@ -45,11 +45,11 @@ If another network connected to BeeZee is hacked, or BeeZee itself has a bug, th
 **Governance** can add, raise, lower or remove any limit with a proposal that BZE stakers vote on.
 
 {% hint style="info" %}
-**The guardian.** For emergencies, where waiting for a vote would take too long, an address held by the BeeZee team, the *guardian*, can **lower** a limit or **pause** a token entirely. It can never raise a limit, and a paused token is reopened only by a governance vote.
+**The guardian.** For emergencies, where waiting for a vote would take too long, one address chosen by governance, the *guardian*, can **lower** a limit or **block** a token from crossing chains entirely. It can never raise a limit, and a blocked token is let through again only by a governance vote. See [The Guardian](../overview/features/guardian.md).
 {% endhint %}
 
 {% hint style="warning" %}
-**Limits can change.** What is written here is how things work today. The limits are set by governance and can be raised, lowered or removed later, and a token that has no limit now may get one. Check the current limits on a block explorer, or with the `ratelimit` queries if you use the command line.
+**Limits can change.** What is written here is how things work today. The limits are set by governance and can be raised, lowered or removed later, and a token that has no limit now may get one. Check the current limits, and how much of today's limit is used, on the [Cross-chain page](../apps/explorer/cross-chain.md) of the BZE Explorer.
 {% endhint %}
 
 ## Questions
