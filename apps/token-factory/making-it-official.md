@@ -49,7 +49,7 @@ Your token's page shows the brand kit small under **Details and look**. As the a
 Select **Save brand kit** and confirm in your wallet. It's public, and apps that support brand kits pick it up right away. Anyone can open the editor and try templates, but only the token's admin can save, edit or remove it (**Remove brand kit** is on the token's page).
 
 {% hint style="warning" %}
-**Set it while you are the admin.** If you ever renounce admin, the brand kit stays as it is and you can no longer save it: a brand kit you never set stays unset, unless a governance vote appoints a new admin, which is rare. See [Permissions](managing-your-token.md#permissions).
+**Set it while you are the admin.** If you ever renounce admin, the brand kit stays as it is and you can no longer save it: a brand kit you never set stays unset. See [Permissions](managing-your-token.md#permissions).
 {% endhint %}
 
 {% hint style="success" %}

@@ -78,7 +78,11 @@ Shown under **Chain change** as **Change the fees of … pools**, with one line 
 
 ### Giving a token a new admin
 
-Shown under **Chain change** as **Give control of … to …**, with the token and the new address. Voting **Yes** makes that address the admin of that Token Factory token, even one whose admin was renounced: it can then edit the token's name, logo, description, brand kit and fees, and transfer or renounce admin. If minting was turned off for good, for example because the admin renounced, it stays off: the new admin can never mint. Once a token's admin is renounced, only such a vote can give it an admin again, and these proposals are rare. See [Managing Your Token](../token-factory/managing-your-token.md#renounce-admin).
+Shown under **Chain change** as **Give control of … to …**, with the token and the new address. Voting **Yes** makes that address the admin of that Token Factory token, even one whose admin was renounced: it can then edit the token's name, logo, description, brand kit and fees, and transfer or renounce admin. If minting was turned off for good, for example because the admin renounced, it stays off: the new admin can never mint.
+
+{% hint style="warning" %}
+**This is an emergency path, not a service.** It exists to recover a token's admin when something has gone badly wrong, and the network avoids using it. It is meant only for a token run by a trusted party. Expect such proposals to be rare, and expect any other one to fail.
+{% endhint %}
 
 {% content-ref url="../../overview/features/guardian.md" %}
 [guardian.md](../../overview/features/guardian.md)
