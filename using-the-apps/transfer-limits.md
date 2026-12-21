@@ -31,8 +31,8 @@ Transfers are counted against each other: BZE coming back over a connection free
 
 Your tokens are never stuck in between.
 
-* **Sending out of BeeZee:** the transfer fails straight away, before anything leaves your wallet. You only pay the network fee.
-* **Sending into BeeZee:** BeeZee refuses the transfer and your tokens are returned to your address on the chain you sent from. The refund is automatic once the relayer delivers the answer, usually within a few minutes.
+* **Sending out of BeeZee:** the Withdraw form shows how much more fits today and refuses a larger amount before you sign, so nothing is sent and no fee is paid. (A transfer sent another way, not through the apps, is refused by the network and only costs the network fee.)
+* **Sending into BeeZee:** the Deposit form also shows how much more fits today and won't send a larger amount. If a deposit over the limit arrives anyway, for example sent straight from a wallet on the other chain, BeeZee refuses it and your tokens are returned to your address on the chain you sent from. The refund is automatic once the relayer delivers the answer, usually within a few minutes.
 
 Then you can try again after midnight UTC, or split the amount into smaller transfers.
 
