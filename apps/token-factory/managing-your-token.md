@@ -79,7 +79,7 @@ Where the token can be traded: its liquidity pools and order-book markets, whoev
 Also in Trading, everyone can see the token's three fee settings. A new token starts with none of them: both rates at 0% and no community pool.
 
 * **Transfer fee**: an extra charged on top of app fees paid in your token, for example a Token Factory creation fee, a DEX order fee or a daily prize fee. It is never charged when people simply send your token to each other or to another chain. Up to 5%.
-* **Gas surcharge**: an extra on the network fee when someone pays it in your token. Up to 200%.
+* **Gas surcharge**: an extra on the network fee when someone pays it in your token. Up to 200%. Other BeeZee apps, such as Communities and the fee token picker, call the same setting the **network fee surcharge**.
 * **Community pool**: the address that receives both of these fees, for example your project's multisig. It also receives the **Treasury** share of the swap fees in your token's liquidity pools whenever that share is paid in your token, that is when someone sells your token in the pool. **None** means there is no community pool: the transfer fee and gas surcharge are then burned.
 
 The admin gets **Edit**, which opens a form with **Community pool (optional)** (a regular wallet address, with **Clear** to remove it), **Transfer fee (%, 0 to 5)** and **Gas surcharge (%, 0 to 200)**. **Reset to defaults** sets everything back to no fees and no pool. Before you save, the form lists every change as old → new. Select **Save fee settings** and confirm in your wallet: it costs only the network fee, and the new settings apply right away.
