@@ -98,6 +98,35 @@ Unstaking often isn't instant. BZE staking, simple rewards and many compounded r
 **For example.** A gaming guild funds a daily **$GUILD** prize in the $GUILD compounded reward. Members stake their $GUILD from the Staking page, watch their share tick up, and claim whenever they like. When a partner studio airdrops some extra $GUILD to its stakers to celebrate a launch, everyone staking gets a slice, simply for being part of the guild.
 {% endhint %}
 
+## Rewards that vote in a DAO
+
+A simple or compounded reward can also be how a [stakers DAO](../../overview/features/daos.md) votes: everyone staking in it gets a say in that DAO, and the more they stake, the more their vote counts. One reward can vote in several DAOs. A DAO can only pick rewards with an unlock period of at least **5 days**, at the time of writing (check the **DAOs** group on the [Chain parameters](https://explorer.getbze.com/parameters?group=dao) page of the BZE Explorer).
+
+When a reward votes in a DAO, its **Stake** (or **Add**) and **Unstake** (or **Exit**) dialogs say so, naming the DAO with a link to its page in the DAO app:
+
+* **No vote going on.** Staking shows a short line, like "This reward's stake votes in DAO Guild Council." (a compounded reward says "This compounded reward's stake…"). Leaving shows nothing: it only matters for proposals submitted later.
+* **A vote going on.** Staking shows a warning: "Stake you add now won't count on its 1 open proposal; the stake you already have here still counts, before or after you vote." Unstaking or exiting warns: "Leaving now lowers your votes on 1 open proposal of DAO Guild Council, and joining again won't bring them back."
+
+The same notices show when you lock or unlock LP shares in a pool's [Boost Rewards](liquidity-pools.md#boost-rewards). They only explain: they never stop you from staking or leaving.
+
+Here's what happens to your votes:
+
+* **Stake you already had when a proposal was submitted counts on it**, whether you vote before or after adding more.
+* **Stake you add later counts only on proposals submitted after it**, whether it's your first stake or a top-up. Topping up never takes away the votes of the stake you already had.
+* **Unstaking or exiting while a vote is on takes that stake out** of the open proposals, even if you've already voted, and staking again doesn't bring it back on them. Once a proposal's voting time is over its result is final, so leaving then changes nothing on it.
+
+{% hint style="success" %}
+**For example.** You stake **$GUILD** in the guild's compounded reward, which the guild's DAO votes with. The DAO is voting on this season's tournament prizes, and you'd like to add more $GUILD. The **Add** dialog warns you the extra won't count on that vote, but the $GUILD you already had still does. You vote, top up, and your bigger stake counts from the next proposal on. Exiting before the vote ends would take your stake out of it.
+{% endhint %}
+
+{% hint style="info" %}
+The notices need BZE Scan, the service behind the explorer. If it isn't answering, the dialogs show no notice, but the rules above still apply. A DAO's page in the [DAO app](https://dao.getbze.com) lists the rewards it votes with under **Who votes**.
+{% endhint %}
+
+{% content-ref url="../../overview/features/daos.md" %}
+[daos.md](../../overview/features/daos.md)
+{% endcontent-ref %}
+
 For step-by-step guides, head to the pages built for each:
 
 {% content-ref url="../staking/staking-your-bze.md" %}

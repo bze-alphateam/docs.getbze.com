@@ -64,6 +64,31 @@ Once you're staked, **Your position** shows how much you stake and your **share 
 **Unstaking is all or nothing, and not always instant.** Your whole stake leaves the pool and stops earning the moment you unstake. If you only want some of it back, unstake everything and stake the rest again once it has returned.
 {% endhint %}
 
+## When the pool votes in a DAO
+
+A holders pool can also be how a [stakers DAO](../../overview/features/daos.md) votes: everyone staking in the pool gets a say in that DAO, weighted by their stake. A pool can vote in several DAOs, as long as its unlock time is at least **5 days**, at the time of writing (check the **DAOs** group on the [Chain parameters](https://explorer.getbze.com/parameters?group=dao) page of the BZE Explorer).
+
+When it does, the **Stake** and **Unstake** dialogs say so, naming the DAO with a link to its page in the DAO app (the dialogs call the pool a "program" here):
+
+* **No vote going on.** Staking shows a short line, like "This program's stake votes in DAO Guild Council." Unstaking shows nothing: it only matters for proposals submitted later.
+* **A vote going on.** Staking warns: "Stake you add now won't count on its 1 open proposal; the stake you already have here still counts, before or after you vote." Unstaking warns: "Leaving now lowers your votes on 1 open proposal of DAO Guild Council, and joining again won't bring them back."
+
+The notices only explain: they never stop you from staking or unstaking.
+
+Here's what happens to your votes:
+
+* **Stake you already had when a proposal was submitted counts on it**, whether you vote before or after adding more.
+* **Stake you add later counts only on proposals submitted after it**, whether it's your first stake or a top-up. Topping up never takes away the votes of the stake you already had.
+* **Unstaking while a vote is on takes your stake out** of the open proposals, even if you've already voted, and staking again doesn't bring it back on them. Once a proposal's voting time is over its result is final, so unstaking then changes nothing on it.
+
+{% hint style="success" %}
+**For example.** The gaming guild's DAO votes with the **$GUILD** holders pool, and it's voting on this season's tournament prizes. You'd like to stake more $GUILD, and the **Stake more** dialog warns you the extra won't count on that vote, while the $GUILD you already stake still does. So you vote first, then stake more: your bigger stake counts from the next proposal on.
+{% endhint %}
+
+{% content-ref url="../../overview/features/daos.md" %}
+[daos.md](../../overview/features/daos.md)
+{% endcontent-ref %}
+
 ## Growing the pool
 
 Two buttons link to Token Factory, where the rewards behind a holders pool are set up:
