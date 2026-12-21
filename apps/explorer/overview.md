@@ -89,3 +89,11 @@ The light is checked once a minute, and you can hover it to see when it was last
 {% content-ref url="parameters.md" %}
 [parameters.md](parameters.md)
 {% endcontent-ref %}
+
+{% content-ref url="cross-chain.md" %}
+[cross-chain.md](cross-chain.md)
+{% endcontent-ref %}
+
+{% content-ref url="guardian.md" %}
+[guardian.md](guardian.md)
+{% endcontent-ref %}

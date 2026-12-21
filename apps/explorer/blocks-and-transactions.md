@@ -32,6 +32,8 @@ Not everything that moves coins is a transaction. Every block, the network also 
 
 Want to know when a block in the future will arrive, say the height a network upgrade is scheduled for? Open **Future block** (linked in the page footer). Type a **block height** to get an estimated date and time, or type a **date and time** to get the block height expected then. The page explains its estimate, which uses the recent average block time, so the further away the block, the rougher the guess.
 
+**Planned blocks** on the same page lists the upgrades that are scheduled, and an emergency halt while the chain waits for one (see [Governance & Upgrades](governance-and-upgrades.md#emergency-halts)).
+
 If you open a block that hasn't been produced yet, the explorer says so and shows the block as soon as it appears.
 
 ## Transactions
@@ -63,7 +65,19 @@ When the action is something you can do yourself, a link takes you to the right 
 **Just sent something?** If you open a transaction the moment you sent it, the page says **Looking for this transaction…** and fills in on its own as soon as it is in a block, usually within a few seconds.
 {% endhint %}
 
-For traders, transaction pages are the receipts of the DEX: every order, fill, swap and liquidity change is spelled out with the market, the price and the amounts. To see everything one account did, open the account instead: see [Accounts](accounts.md).
+For traders, transaction pages are the receipts of the DEX: every order, fill, swap and liquidity change is spelled out with the market, the price and the amounts.
+
+### What happened to your order
+
+Under an order, the transaction page tells you what the order book did with it, in lines like these:
+
+* **Filled right away: 600 BZE for 7.5 USDC with …**: the part that matched waiting orders at once, and whose orders it matched.
+* **… still waiting on the order book · order #…**: the rest became an order of its own. Later the line says whether it has **since filled** or was **since cancelled**.
+* **Added 400 BZE to your order at this price; it now rests as order #… (total 1,000 BZE), at the back of the queue**: you already had an order at exactly this price, so the new amount joined it instead of opening a second one.
+* **Stopped after the most fills one order can take (…); … was not filled and … was sent back. Send another order for the rest.**: one order can only match a limited number of waiting orders (see **Most fills per order** on the [Parameters page](parameters.md)). The rest came straight back to your wallet in the same transaction.
+* **The rest was below the minimum order: … sent back.**: the leftover was too small to wait on the order book, so it came back to you.
+
+If the order book has not handled the order yet, the page says **The order book processes this at the end of the block; the outcome will appear here.** and fills in on its own. To see everything one account did, open the account instead: see [Accounts](accounts.md).
 
 {% content-ref url="accounts.md" %}
 [accounts.md](accounts.md)

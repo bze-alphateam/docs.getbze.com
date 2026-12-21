@@ -79,6 +79,8 @@
   * [Tokens](apps/explorer/tokens.md)
   * [Governance & Upgrades](apps/explorer/governance-and-upgrades.md)
   * [Chain Parameters](apps/explorer/parameters.md)
+  * [Cross-chain](apps/explorer/cross-chain.md)
+  * [Guardian](apps/explorer/guardian.md)
 * [BZE Hub](apps/hub/README.md)
   * [Overview](apps/hub/overview.md)
 * [CoinTrunk Extension](apps/cointrunk-extension/README.md)
