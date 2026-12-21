@@ -29,3 +29,11 @@ The BZE Explorer is the window onto everything happening on BeeZee: every block,
 {% content-ref url="daos.md" %}
 [daos.md](daos.md)
 {% endcontent-ref %}
+
+{% content-ref url="cross-chain.md" %}
+[cross-chain.md](cross-chain.md)
+{% endcontent-ref %}
+
+{% content-ref url="guardian.md" %}
+[guardian.md](guardian.md)
+{% endcontent-ref %}
