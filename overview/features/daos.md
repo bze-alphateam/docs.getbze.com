@@ -27,7 +27,7 @@ You can browse every DAO, vote and make proposals in the [DAO app](https://dao.g
 When a DAO is created, it picks **who votes**. This can't change later.
 
 * **A member list.** A fixed list of addresses, one vote each: a team, a council, a club. It can have up to **128 members** at the time of writing. Members join and leave through the DAO's own decisions: someone proposes adding or removing them, and the members vote. If a DAO lets anyone propose, the DAO app shows a **Request to join** button to people who aren't members yet.
-* **Stakers.** Everyone who stakes in the reward programs the DAO picked, with voting power equal to their stake. A stakers DAO can use up to **5 staking programs** and/or **one holders pool** (called a compounded reward on the DEX and in Token Factory), all staking the same token, each with an unstaking time of at least **5 days** at the time of writing. You join by staking in one of them, on the DEX or in the Communities app, and you leave by unstaking. The DAO's page in the DAO app lists its programs under **Who votes**.
+* **Stakers.** Everyone who stakes in the reward programs the DAO picked, with voting power equal to their stake. A stakers DAO can use up to **5 [staking programs](../../apps/communities/staking-programs.md)** and/or **one [holders pool](../../apps/communities/holders-pool.md)** (called a compounded reward on the DEX and in Token Factory), all staking the same token, each with an unstaking time of at least **5 days** at the time of writing. You join by staking in one of them, on the DEX or in the Communities app, and you leave by unstaking. The DAO's page in the DAO app lists its programs under **Who votes**.
 
 {% hint style="success" %}
 **For example.** A gaming guild runs a stakers DAO for **$GUILD**. Members who stake $GUILD in the guild's holders pool vote on the tournament prizes, and the more $GUILD you stake, the more your vote counts.
@@ -40,9 +40,9 @@ Everything a DAO does starts as a **proposal**: a title, a summary and the actio
 * **Who can propose** is one of the DAO's rules: only its voters, or anyone.
 * **Proposing can cost something.** A DAO may ask a **proposal cost**, which you never get back, and/or a **deposit**, which you get back or lose depending on the DAO's rules (for example, kept if the proposal is rejected). The DAO app shows both before you submit.
 * **Voting.** Voters pick **Yes**, **No** or **Abstain** until the voting time ends, and they can change their vote as often as they like until then.
-* **The rules are fixed when a proposal opens.** If the DAO later changes its rules, its members or its staking programs, proposals already open are still decided by the rules they started with.
+* **The rules are fixed when a proposal opens.** If the DAO later changes its rules or its staking programs, proposals already open are still decided by the rules they started with.
 
-A proposal **passes** when enough voters took part (the **turnout**) and **Yes** got more than the DAO's yes share of the Yes and No votes. Abstain counts for the turnout, not for either side. A tie never passes.
+A proposal **passes** when enough voters took part (the **turnout**) and **Yes** got more than the DAO's yes share of the Yes and No votes. Abstain counts for the turnout, not for either side. Yes has to be strictly **more than** that share, so with the usual 50% a tie fails.
 
 ### How stake counts in a stakers DAO
 
@@ -51,6 +51,11 @@ A proposal **passes** when enough voters took part (the **turnout**) and **Yes**
 * **Unstaking during a vote takes your share out.** Your vote on every open proposal loses the stake you removed, and staking again doesn't bring it back on those proposals.
 
 The unstaking time of at least 5 days is what keeps this fair: nobody can vote, unstake and vote again from another wallet during the same vote.
+
+### How members count in a member list
+
+* **New members vote on proposals opened after they joined**, not on the ones already open.
+* **A removed member's votes stop counting at once** on every proposal still being voted on, and they don't come back even if the member is added again.
 
 ## After the vote
 
